@@ -735,6 +735,36 @@ The first test is not a new road. It is a clear footpath, a working taxi meter, 
 
 ---
 
+## 13. Future considerations
+
+The following idea is not part of the 6-month action plan. It is recorded for future study and for the 12-month review.
+
+### 13.1 Floating parking at North Harbour
+
+A public proposal by @DhivehiOne (23 November 2026) suggests acquiring one or two second-hand Pure Car & Truck Carriers (PCTCs), mooring them permanently at North Harbour once it becomes available after the Thilafushi move, and using them as floating parking for long-stay cars. The proposal estimates 3,000–4,000 spaces, a modest daily fee, and the release of 16–21 km of street space. It cites about 30,000 excess vehicles, which is broadly consistent with the IUM study’s proposed fleet of about 89,000 against about 119,000 vehicles on the road.
+
+**Assessment.** The idea is worth studying, but it is not a quick win. It could complement the parking, abandoned-vehicle, and resident-permit measures by giving long-stay vehicles an off-street alternative. It should not substitute for enforcement, permits, or the road standard.
+
+**What a feasibility study should cover:**
+
+- vessel acquisition or lease, and structural conversion;
+- mooring, access, and shuttle or ferry links to Male’;
+- fire safety, ventilation, and emergency evacuation;
+- marine environmental protection, fuel and waste management, and storm resilience;
+- insurance, liability, and security;
+- customs and port approvals;
+- capital and operating costs, tariff, and utilisation;
+- management model, including a possible public-private partnership;
+- comparison with land-based parking, resident permits, and public transport improvements.
+
+**Potential leads.** Ministry of Transport, GMTMO, Maldives Ports Limited or MTCC, Male’ City Council, the Environment Protection Agency, and private operators.
+
+**Next step.** Include the idea in the 12-month review as a candidate for a feasibility study. Do not commit public funds until the study is complete.
+
+**Source.** @DhivehiOne, X post, 23 November 2026: https://x.com/DhivehiOne/status/2124720920552251842
+
+---
+
 ## Annex A: IUM study summary
 
 The IUM report is included in this repository as `IUM_GMR_Vehicle_Restrictions_Study_2025.pdf`.

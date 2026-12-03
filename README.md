@@ -10,7 +10,7 @@ A working policy brief on immediate measures to make the Greater Male’ Region 
 
 | File | Description |
 |---|---|
-| `policy_brief_draft.md` | The draft policy brief: evidence, eight headline measures, phasing, costs, monitoring, risks, and legal annex |
+| `policy_brief_draft.md` | The draft policy brief: evidence, eight headline measures, phasing, costs, monitoring, risks, legal annex, and future considerations |
 | `google_form_questions.md` | A ready-to-paste 10-question Google Form for public consultation |
 | `IUM_GMR_Vehicle_Restrictions_Study_2025.pdf` | The IUM report *Assessment to Determine Vehicle Restrictions in the Greater Male’ Region (GMR)*, March 2025 |
 
@@ -28,6 +28,10 @@ The draft sets out a 6-month action plan:
 8. State fleet consolidation, with a 20% reduction in 12 months.
 
 The first phase is low-cost and relies on existing powers, existing staff, and better coordination.
+
+## Future consideration
+
+The draft also records a longer-term idea for study: using one or two moored car carriers at North Harbour as floating parking for long-stay cars. It is not part of the 6-month plan. See section 13 of the brief.
 
 ## How to use this repository
 
