@@ -1,20 +1,20 @@
 # Traffic Solutions for the Greater Male’ Region
 
-A working policy paper on immediate administrative measures and a 24-month reform track to make the Greater Male’ Region more livable. The project draws on the Islamic University of Maldives (IUM) study on vehicle restrictions and on policy proposals developed with local stakeholders.
+A working policy paper setting out tentative measures to make the Greater Male’ Region more livable. It proposes no implementation timetable and assigns no lead agency. The project draws on the Islamic University of Maldives (IUM) study on vehicle restrictions and on policy proposals developed with local stakeholders.
 
 ## Status
 
-**Working paper, version 1.5.** The paper is being shared for discussion and will be updated as further proposals and data are added.
+**Working paper, draft v1.9.** The paper is being shared for discussion and will be updated as further proposals and data are added. It is not a committed implementation plan. This version is restructured to the Expat Policy Brief format and rewritten in plain language for a lay reader. It opens with an Introduction, then the Executive Summary, then a reader’s guide.
 
 ## Contents
 
 | File | Description |
 |---|---|
-| `policy_brief_draft.md` | The draft working paper: evidence, 17 measures, legal route, phasing, costs, monitoring, risk themes, legal annex, and future considerations |
+| `policy_brief_draft.md` | The draft working paper: evidence key, executive summary with seven headline points, the problem, a tagged legal frame, seventeen measures in a five-part policy package, costs, risks, monitoring, annexes, and version history |
 | `policy_brief_draft.pdf` | Print-ready PDF of the draft working paper (A4) |
 | `dhivehi_summary_and_charter.md` | Dhivehi summary and public enforcement charter |
 | `traffic_survey_questionnaire_dv.md` | Dhivehi version of the 10-question public survey |
-| `figures/` | Timeline and parking-zone concept figures used in the paper |
+| `figures/` | Parking-zone concept figure used in the paper |
 | `motorcycle_parking_and_enforcement_memo.md` | Research and indicative finance memo on vertical motorcycle parking, the traffic warden corps, and community-service road maintenance |
 | `warden_operations_manual.md` | Job descriptions and standard operating procedures for the traffic warden corps |
 | `project_hiring_plan.md` | Phased hiring plan, recruitment process, training plan, budget, and wider programme staffing |
@@ -35,13 +35,13 @@ The paper sets out 17 measures in four tracks:
 3. **Parking and motorcycles:** four-wheel resident permits, free designated motorcycle bays, abandoned-bike removal, and a feasibility-gated vertical motorcycle parking pilot.
 4. **Road space and state fleet:** heavy-vehicle and loading windows, a road-width and emergency-access standard, pedestrian streets, cycle taxis, and state fleet right-sizing.
 
-The first six months deliver administrative measures under existing powers. Lower fines, the red tag, community service for minor parking, resident permits, taxi metering and the refusal offence, cycle-taxi licensing, garage-letter repeal, and vertical parking site designation depend on regulations or Act amendments. The target is a Ministry-sponsored bill in the People’s Majlis by month 6 and passage by month 12–18.
+Some measures may be possible under existing powers. Lower fines, the red tag, community service for minor parking, resident permits, taxi metering and the refusal offence, cycle-taxi licensing, garage-letter repeal, and vertical parking site designation would depend on regulations or Act amendments. The paper does not propose a bill, a sponsor, or a passage date.
 
-The paper does not cap vehicle ownership. It manages use through parking charges, enforcement, and safety standards, so that future residents are not forced to buy scarce rights from existing owners. Motorcycle parking remains free in designated bays; the vertical pilot is free at the point of use for its first 12 months, and the 1:1 rule does not remove free bays without replacement capacity.
+The paper does not cap vehicle ownership. It manages use through parking charges, enforcement, and safety standards, so that future residents are not forced to buy scarce rights from existing owners. Motorcycle parking remains free in designated bays; the vertical pilot is free at the point of use during the pilot, and the 1:1 rule does not remove free bays without replacement capacity.
 
 ## Future consideration
 
-The paper also records a longer-term idea for study: using one or two moored car carriers at North Harbour as floating parking for long-stay cars. It is not part of the 6-month plan. See section 13 of the paper.
+The paper also records a longer-term idea for study: using one or two moored car carriers at North Harbour as floating parking for long-stay cars. It is not part of the current proposals and is recorded for further study only. See section 16 of the paper.
 
 ## How to use this repository
 

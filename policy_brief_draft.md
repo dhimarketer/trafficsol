@@ -1,156 +1,253 @@
 # Moving Greater Male’: A Working Paper on a More Livable City
 
-**A 6-Month Administrative Action Plan with a 24-Month Reform Track**
+**A plain-language brief for residents, councils, officials, journalists and the public**
 
-**Working paper — Version 1.5 · 4 December 2026**
+**Draft v1.9 — foundational document for policymakers, journalists and the public — 5 December 2026**
 
----
+**Prepared by:** Greater Male’ Traffic Policy Project<br>
+**Stable web address:** https://github.com/dhimarketer/trafficsol<br>
+**Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)<br>
+**Cite as:** Greater Male’ Traffic Policy Project, *Moving Greater Male’: A Working Paper on a More Livable City*, draft v1.9 (5 December 2026), https://github.com/dhimarketer/trafficsol.
 
-## About this document
-
-This is an independent policy document. It draws on the Islamic University of Maldives (IUM) report *Assessment to Determine Vehicle Restrictions in the Greater Male’ Region (GMR)*, published in March 2025, together with the Land Transport Act (Act No. 16/2026), the Taxi Regulation (2022/R-132), the Regulation on Parking of Land Vehicles (2021/R-150), and the policy proposals developed for this project. It is not endorsed by IUM, Male’ City Council, the Greater Male’ Transport and Mobility Office (GMTMO), or any other agency. The legal annex contains drafting instructions, not legal advice.
-
-**Status and use.** This is a discussion paper and a phased action framework, not a ready-to-implement plan. Capacity, cost and revenue figures are planning estimates and must be tested through the site survey, procurement and baseline data plan before any commitment. Figures labelled as ceilings are not targets. Section 3 contains a consolidated “How to read the figures” note; the document does not repeat that disclaimer at every paragraph.
-
-**Scope.** The enforcement, parking-permit and kerb-management measures apply to Male’ City. Taxi, freight, cycle-taxi, motorcycle and cross-region measures apply across the Greater Male’ Region, with Hulhumale’ and Villimale’ councils and the Housing Development Corporation (HDC) at the table. The first 24 months are Male’-led because the main legal instruments are Male’ instruments; regional measures are co-owned.
-
-**Source and permission.** The IUM report is cited, not reproduced, in the published working paper. Permission to redistribute the report should be confirmed with IUM and the Council before it is published outside this project. Companion technical notes — the motorcycle parking and enforcement memo, the warden operations manual, the hiring plan and the survey — are available separately and do not form part of the public paper’s narrative.
-
-**Style.** Prose uses “per cent”; tables use %. Distances use km and km². Place names use the apostrophe: Male’, Hulhumale’, Villimale’. The legacy 10-foot corner rule is retained and glossed once as about 3 m.
-
-**Dhivehi versions.** A Dhivehi summary and public enforcement charter, and a Dhivehi version of the survey, are available alongside this paper. The Dhivehi survey should be the primary field version, with English for non-Dhivehi speakers.
+**A note on this version.** This version opens with a short introduction, then the executive summary, then the reader’s guide. The facts, proposals and numbers are the same as in v1.8. We have tried to write in fuller, calmer sentences for politicians, officials and lay readers. Nothing here is government policy or legal advice. The paper has no timetable and no lead agency, because no one has yet agreed to adopt it.
 
 ---
 
-## Executive summary
+## Introduction
 
-Greater Male’ is not short of evidence. It is short of enforcement, road space, and a working taxi system. The Land Transport Act is now in force, the Greater Male’ Transport and Mobility Office has been established, and the IUM study has mapped the problem. This is the first moment when the city can act on all three at once.
+Imagine a mother walking her child to school in Male’. The footpath is blocked by motorcycles. She steps onto the road. A car passes too close. She reaches the school gate, but a car is parked across it. She has to walk around. That is not a small inconvenience. It is a daily risk.
 
-The IUM study found about 119,000 vehicles in the Greater Male’ Region, including about 103,300 motorcycles, 7,505 cars, 2,050 pickups, 1,374 vans, 1,473 battery scooters, and about 3,400 other vehicles (trucks, lorries, jeeps, buses, electric bicycles and others). Motorcycles are about 87 per cent of the fleet. Vehicles occupy about 82 per cent of road space in Male’, leaving 18 per cent for pedestrians. The study counted 132,230 motorcycle parking slots, about 1.3 per motorcycle, though it does not say how many are legal marked bays and how many are observed or informal positions. On any reading, the motorcycle problem is where bikes park and whether the space is legal, not how many exist in aggregate; car parking is genuinely constrained at about 0.66 slots per four-wheeled vehicle. The study found 71,868 vehicles without current roadworthiness, and its method-based ceilings were about 85,633 vehicles under a 15-year age limit and about 100,175 under roadworthiness testing. Those are not targets of this document.
+Imagine a worker finishing a late shift. He waits for a taxi. The first driver asks where he is going, then says no. The second asks for a price that is higher than it should be. He pays because he has no choice.
 
-The study’s long-term answer is vehicle restriction. This document does not adopt that as an ownership cap. A cap would freeze today’s distribution and make future owners pay existing owners for the right to own a vehicle. Instead, the document manages **use**: it charges for road and kerb space, enforces the rules that already exist, and allocates street space to pedestrians, public transport, and essential access. It starts with measures that need existing powers and staff, then builds enforcement capacity, then moves to infrastructure.
+Imagine a shop owner near the market. Her customers cannot park. Deliveries arrive at the worst time. Her street is full of cars that have not moved in weeks.
 
-The plan has seventeen measures in four tracks: enforcement and compliance; taxi reform; parking and motorcycle management; and road space and state fleet. None requires a numerical cap on ownership. Each is marked as administrative, regulatory, or requiring an Act amendment, so the six-month boundary is honest about what can actually be delivered.
+These scenes are not unusual. They are the everyday result of too many vehicles, too little road, and rules that are not enforced. Greater Male’ is one of the most densely settled places in the region. Male’ is about 2 km². Hulhumale’ is growing quickly. Villimale’ is small and linked by ferry. The road network is narrow. We cannot build our way out of this. We have to use the space we have better.
 
-| # | Measure | Phase | Legal route | Lead |
-|---|---|---|---|---|
-| 1 | Night-time enforcement protocol | 0–3 months | Administrative | Council, Police |
-| 2 | Proportional fines, community service, red tags, warden corps | Wardens 0–6; fines/red tags/community service 6–18 | Mixed | Police, MIRA, Council |
-| 3 | Abandoned and long-parked vehicle removal | 0–3 months | Administrative (2021/R-150) | Council, Police |
-| 4 | Auction of unclaimed vehicles | 0–3 months | Administrative/regulation | Council, Police |
-| 5 | Garage-letter abolition | 6–12 months | Regulation or Act | Ministry of Transport, Council |
-| 6 | Four-wheel resident parking permits | Pilot 3–6; city-wide 6–24 | Regulation | Council |
-| 7 | Published enforcement rules and schedule | 0–3 months | Administrative | Council, Police |
-| 8 | App-based taxi metering and fare cap | Publish 3–6; rollout 6–24 | Regulation | Ministry of Transport, Taxi Board |
-| 9 | Open app standards and dispute platform | 3–24 months | Regulation | Ministry of Transport, GMTMO |
-| 10 | Taxi centre accountability and fleet management | 3–24 months | Regulation | Ministry of Transport, Taxi Board, GMTMO |
-| 11 | Licensed-taxi compact | 3–24 months | Regulation and budget | Ministry of Transport, Taxi Board, GMTMO, Council |
-| 12 | Cycle taxis | Registration 3–6; licensing 6–12 | Regulation or Act | Council, Ministry of Transport, Police |
-| 13 | Vertical motorcycle parking and supporting measures | Survey 0–6; pilot 6–18; scale 18–24 | Administrative/regulation | Council, GMTMO, Ministry of Transport |
-| 14 | Heavy vehicle and loading windows | 3–6 months | Administrative/regulation | Ministry of Transport, Police |
-| 15 | Road width and emergency access standard | Audit 0–6; upgrades 18–24; five-year rollout | Regulation | Ministry of Transport, Council |
-| 16 | Pedestrian streets | Trials 18–24; five-year rollout | Administrative/regulation | Ministry of Transport, Council |
-| 17 | State fleet right-sizing | Audit 0–6; cut 6–24 | Administrative | Ministry of Finance, Cabinet Office |
+Traffic is not only a transport problem. It is a health problem, because polluted air and dangerous roads hurt people. It is an economic problem, because delays cost money and make it harder to do business. It is a fairness problem, because the people with the least power are the most exposed: children, older people, disabled people and low-income commuters.
 
-“Ministry of Transport” is shorthand for the Ministry of Economic Development, Transport and Trade. “GMTMO” is the Greater Male’ Transport and Mobility Office. The road-width and pedestrian-street capital works extend beyond the 24-month track to a five-year rollout; the 24-month track covers the audits, first upgrades and trials.
+The good news is that the Maldives is not starting from zero. The Land Transport Act is now in force. The Greater Male’ Transport and Mobility Office has been established. The Islamic University of Maldives has completed a detailed study of the problem. We have the evidence. What we need now is a practical conversation about what to do first.
 
-**What can be delivered in six months.** Administrative measures: the night protocol; the enforcement charter and schedule; abandoned-vehicle removal and the first auction; the public survey and baseline; the first warden tranche recruited and trained, with designation under regulation; the vertical parking site survey; the taxi fare schedule and consultation; cycle-taxi registration under existing powers; heavy-vehicle windows, including the 17:30–18:00 office pickup; resident-permit pilot design; and the road and state-fleet audits.
+This paper is an independent contribution to that conversation. It draws on the IUM study, the existing laws and regulations, and ideas developed for this project. It is not government policy. It is not legal advice. No institution has agreed to adopt it. It is a set of proposals for discussion.
 
-**What cannot.** Lower fines, the red-tag scheme, community service for minor parking, the compensation order, resident permits (where statutory), taxi metering and the refusal offence, the dispute platform, taxi-centre obligations, cycle-taxi licensing and the nationality rule, garage-letter repeal, and vertical-parking site designation need amendments or regulations. The target is a bill sponsored by the Ministry of Transport, drafted with the Attorney General, introduced in the People’s Majlis by month 6, and passed by month 12–18. If passage slips, the administrative measures proceed and the statutory items stay on the 6–24 month track.
+The paper does not try to solve everything at once. It does not cap how many vehicles a person may own. It manages use: it charges for road and kerb space, enforces the rules that already exist, and gives street space to pedestrians, public transport and essential access. It starts with ideas that can be done under existing powers. It then builds enforcement capacity. It then moves to infrastructure.
 
-**Permits and wardens.** Resident permits are capped at marked resident bays, less reserves for visitors, short stay, emergency access, and accessibility. The cap is likely to be well below 10,000 permits; the warden funding model therefore does not assume 10,000. Wardens are funded from a general-budget floor, with fines, permits and parking fees as top-up. Hypothecation of MIRA collections must be confirmed with the Ministry of Finance and MIRA before it is relied on.
+Some of the ideas are simple. A clear footpath. A published enforcement schedule. A taxi fare you can see before you get in. Some are harder. A resident parking permit. A new way to pay for wardens. A trial of vertical motorcycle parking. A road standard that puts pedestrians and cyclists first. The paper sets out seventeen measures in total, grouped under seven headline points.
 
-**Motorcycles.** Motorcycle parking is free in designated bays. The vertical pilot is free at the point of use for its first 12 months; any later fee must preserve a free or discounted resident option. The 1:1 rule retires legal marked surface bays, not informal footpath parking, and only after free replacement capacity is available. The narrow-road ban is phased with replacement bays. There is no cap on ownership and no net new surface car parking; motorcycle bays are reallocated from carriageway or footpath, not expanded.
+The paper does not attach a timetable. It does not name a lead agency. Those are decisions for the people and institutions concerned. The purpose here is to set out the options clearly enough for politicians, officials and residents to decide what they want to do.
 
-**Governance.** A Male’ City Council-led cross-agency task force, with the Ministry of Transport, Police, Taxi Board, GMTMO, MIRA, Ministry of Finance, Ministry of Health, Ministry of Education, the probation service, and — for regional measures — the Hulhumale’ and Villimale’ councils and HDC. Parliament is the decision-maker for statutory items; the task force and Attorney General prepare the bill. Each agency should publish an FTE and capacity budget before Phase 1.
+You do not need to agree with every idea. You do not need to read every annex. The executive summary gives the main points. The rest of the paper explains the evidence, the legal position, the measures and the costs. If a proposal is taken forward, it will need a proper costed business case and a legal review. This paper is the starting point, not the final word.
 
-**What the dashboard tracks.** Road space freed; taxi active rate and fare compliance; crashes and injuries; public satisfaction; enforcement actions and payment rate; schedule adherence; public awareness in Dhivehi and English; parking compliance; mechanised motorcycle spaces, utilisation and free bays; and community-service hours. Average traffic speed is not a target; it is replaced by pedestrian delay, injury rates, and travel-time reliability.
-
-The first test of the plan is not a new road. It is a clear footpath, a working taxi fare app, and a parking space that is actually used.
+The first test is not a new road. It is a clear footpath, a fair notice, a working taxi fare, and a parking space that is actually used.
 
 ---
 
-## 1. Why this document, and why now
+## 1. Executive summary
 
-Livability is not an abstract idea. It is the ability of a resident to walk to a clinic without stepping into traffic, to send a child to school without fear, to take a taxi without being refused because the destination is not profitable, and to find a parking space without circling the block.
+Greater Male’ is not short of evidence. It is short of enforcement, road space and a working taxi system. The Land Transport Act is now in force. The Greater Male’ Transport and Mobility Office has been set up. The IUM study has mapped the problem. Yet a short trip can still take an hour, a footpath is still treated as a parking bay, and a licensed taxi can still refuse a fare.
 
-Greater Male’ fails too many of these tests. The region is dense, and it will remain dense. Male’ is about 2 km². Hulhumale’ is growing quickly. Villimale’ is small and connected by ferry. The road network is narrow and constrained. The city cannot build its way out of congestion on the same footprint. It has to manage the space it has.
+**The scale is regional.** The IUM study counted about 119,000 vehicles (R). About 103,300 are motorcycles. There are 7,505 cars, 2,050 pickups, 1,374 vans, 1,473 battery scooters and about 3,400 other vehicles. Motorcycles are about 87 per cent of the fleet. Vehicles take up about 82 per cent of road space in Male’, leaving 18 per cent for pedestrians.
 
-The IUM study estimated that urban traffic congestion can cost an economy around 1 per cent of GDP each year. It reported 16,242 accidents, without a stated period or geography; this document treats that as an order-of-magnitude figure, not an annual rate. It found that vehicles occupy around 82 per cent of road space in Male’, leaving only 18 per cent for pedestrians. Those are not only transport statistics. They are health, safety, and equity statistics.
+The study counted 132,230 motorcycle parking slots, about 1.3 per motorcycle. But it does not say how many are legal marked bays and how many are just informal spots (R/U). The real motorcycle problem is where bikes park, not how many there are. Car parking is tighter: about 0.66 slots for every four-wheeled vehicle (R). The study also found 71,868 vehicles without current roadworthiness (R). Its ceilings were about 85,633 vehicles under a 15-year age limit and about 100,175 under roadworthiness testing (R). We do not treat those as targets. The IUM count is the best we have, but it is a floor, not a full inventory (R/U).
 
-This document focuses on immediate measures because the long-term vehicle restriction agenda will take time. The IUM study proposes reducing motorcycles from 103,300 to 76,518, cars from 7,505 to 5,610, pickups from 2,050 to 1,533, and vans from 1,374 to 1,027, for a total of about 89,413 vehicles (the four reduced categories sum to 84,688; about 4,725 industrial and other vehicles are not reduced). Those are the study’s proposals, not the policy of this document. This document does not adopt numerical ownership caps. A cap would freeze today’s distribution and make future owners pay existing owners for the right to own a vehicle.
+The study’s long-term answer is to restrict vehicles. This paper does not cap ownership. A cap would freeze today’s winners in place. Future owners would have to buy the right to own a vehicle from people who already have one. Instead, this paper manages **use**. It charges for road and kerb space. It enforces the rules that already exist. It gives street space to pedestrians, public transport and essential access. It starts with things that can be done under existing powers, then builds enforcement capacity, then moves to infrastructure (A).
 
-In the meantime, the city can recover space and restore order. The administrative measures in this document are designed to be achievable within six months, to build public trust, and to prepare the ground for a larger reform based on managing use, not rationing ownership.
+This paper suggests **seventeen measures**, grouped under seven headline points. There is no timetable and no named lead. Each point below explains the problem, what we would do, and the safeguard that keeps it fair and lawful.
 
----
+1. **Make the rules we already have work.** The law is not silent. The problem is that enforcement is patchy. People do not know when officers will come, which spots are enforced, or whether a rule will simply be ignored. That makes the system feel unfair and makes it hard to plan. We would start by making the existing rules visible and predictable.
+   - From 22:00 to 08:00, go easy on minor parking only.
+   - Publish a simple charter: where the rules apply, what the penalty is, and when officers will be there.
+   - Remove abandoned and long-parked cars under the existing seven-day rule, and auction them instead of destroying them.
+   - **Safeguard:** full enforcement stays at zebra crossings, school and hospital gates, bus stops, footpaths, corners, clearways, resident bays and taxi stands. Safety and obstruction rules do not change.
 
-## 2. The problem in Greater Male’
+2. **Make fines fair and build a civilian warden corps.** Fines are high, but the chance of being caught is low. When a fine is rare, it feels like a lottery. Many people do not pay. That is not deterrence, and it is not revenue. We would make the penalty fit the offence and build a civilian corps to enforce the rules consistently.
+   - Lower minor parking fines to MVR 100, set obstruction at MVR 500, and keep the higher safety fines.
+   - Let a first minor offender do community service instead of paying.
+   - Use a red tag with photos, a summons and an appeal for clear safety and access violations, and recruit civilian wardens to record offences.
+   - **Safeguard:** wardens will not arrest people, tow cars or direct moving traffic. There will be no ticket quotas. The lower fines, red tag, community service and compensation order need amendments or regulations.
 
-### 2.1 Too many vehicles on too little road
+3. **Fix the taxi system.** Taxis are licensed, but many are underused. Fares are a mystery, and passengers cannot know the price before the trip. Many centres collect a fee but provide no dispatch or fleet management. We would make the fare visible, the service defined and the data open.
+   - Make licensed taxis use an approved app that works offline, shows the fare before the trip and gives a receipt.
+   - Publish a maximum fare, an open data standard and a simple dispute platform.
+   - Let centres charge only for a real service, and offer a compact with ranks, fee relief, welfare and training in return for availability and compliance.
+   - **Safeguard:** no trip above the fare cap. Trip data is limited to what is needed. Metering and the refusal offence need regulations or an Act amendment. Only licensed taxis that meet their duties get the benefits.
 
-The IUM study found about 119,000 vehicles in the Greater Male’ Region. Motorcycles dominate the fleet at about 103,300, followed by 7,505 cars, 2,050 pickups, 1,374 vans, 1,473 battery scooters, and about 3,400 other vehicles (trucks, lorries, jeeps, buses, electric bicycles and others). Motorcycles are about 87 per cent of the fleet. Customs data cited in the study show about 150,074 vehicles imported between 2014 and 2024, of which 96,078 were motorcycles and 7,789 were cars. The study also projects that about 27,500 additional motorcycles could be added by 2032 as newly eligible riders reach driving age. This is not a car-versus-pedestrian story; any credible policy must manage motorcycles as the primary mode, not as an afterthought.
+4. **Manage parking and motorcycle space without capping ownership.** Road space is scarce and free. The first person to park wins. A few people and companies hold fleets of cars on the street. The garage letter is a private rent, not a real check. Motorcycles are the main mode and need a different approach. We would manage parking without capping ownership.
+   - Abolish the garage letter and replace it with a simple registration process.
+   - Introduce a non-tradable resident permit for four-wheeled vehicles, capped at the marked bays and rationed per resident.
+   - Keep motorcycle parking free in marked bays, remove abandoned bikes, and test a small vertical parking pilot with clear stop/go gates.
+   - **Safeguard:** permits are tied to one named resident and one vehicle. Priority goes to residents with no off-street parking, disabled people, carers and low-income residents. There is no cap on motorcycle ownership and no net loss of free motorcycle bays.
 
-The road network is small. The study counted 266 roads in Male’, 244 in Hulhumale’, and 39 in Villimale’. The driving space in Male’ is about 0.308 km². Parking is not one problem but two. The study counted 132,230 motorcycle parking slots — about 1.3 per motorcycle — but it does not define whether these are legal marked bays or include observed and informal positions. On either reading, motorcycle parking is primarily a location, legality and footpath problem, not an aggregate supply shortage. Car parking is genuinely constrained: 7,163 car slots for about 10,929 four-wheeled vehicles, or about 0.66 slots per vehicle. A 2026 media report also suggests that Hulhumale’ accounted for about 64 per cent of national traffic accidents in the first seven months of 2026. That figure should be verified with Police data, but if confirmed it argues for prioritizing Hulhumale’ in road safety and enforcement.
+5. **Make room for people and essential access.** Trucks and loading clog the peak. Narrow roads block ambulances and care services. Pedestrians are pushed to the edge. We would make room for people and essential access.
+   - Set predictable heavy-vehicle and loading windows that protect school and office peaks.
+   - Adopt a road-width and emergency-access standard, audit the roads and publish the list of problem streets.
+   - Trial pedestrian streets near schools and hospitals, and register and insure cycle taxis with marked waiting spots.
+   - **Safeguard:** emergency vehicles, medical supplies, waste and fuel are exempt from loading windows. Pedestrian streets are trialled and discussed before conversion. One-way changes are discussed. The cycle-taxi citizenship rule must be checked against the Constitution and labour law.
 
-This is not only a numbers problem. It is a space-allocation problem. When vehicles occupy 82 per cent of road space, pedestrians, cyclists, children, and people with disabilities are pushed into the margins.
+6. **Make government lead by example.** The state owns too many cars. Many ministries and departments give dedicated cars to senior officials, even when those officials have their own cars. That adds to traffic and weakens public trust. We would make government lead by example.
+   - Make every ministry and department justify each vehicle, with no dedicated car as the default.
+   - Pool the remaining vehicles, except emergency and security vehicles.
+   - Audit and publish the fleet, auction or reallocate surplus vehicles, and cut to the smallest number needed.
+   - **Safeguard:** the proposed 20 per cent cut is a floor, not a target. Security and operational vehicles stay. This is right-sizing, not an attack on officials.
 
-### 2.2 An ageing and unsafe fleet
+7. **Use data and publish it.** There is no complete baseline. We do not have one clear picture of what is happening on the roads. Public trust needs visible, checkable results. We would start with the evidence we have and publish more.
+   - Start with the IUM study, run a public survey and ask agencies for their data.
+   - Use a simple confidence ladder: verified, reported, planning assumption or unknown.
+   - Publish a dashboard on road space freed, taxi compliance, crashes, enforcement and payment, parking compliance, vertical parking use and community-service hours.
+   - **Safeguard:** average traffic speed is not a target. We use pedestrian delay, injuries and travel-time reliability instead. Publish in Dhivehi and English.
 
-The study found that 71,868 vehicles (76.5 per cent of the vehicles required to hold roadworthiness) did not have current roadworthiness. It estimated that a 15-year age limit would leave about 85,633 vehicles, and that roadworthiness testing would set a maximum of about 100,175. These figures use different methods: 71,868 is the current compliance gap, while 100,175 is the study’s method-based ceiling. The current fleet is larger than the ceiling. This document does not rely on either figure as a target.
+Some ideas can be done under existing powers. Others need regulations or an Act amendment. This paper does not propose a bill, a sponsor or a passage date. It does not name a lead agency. Those are decisions for the people and institutions concerned.
 
-Older vehicles produce more emissions and are more likely to break down. Breakdowns and illegal parking then reduce road capacity further. A cleaner, safer fleet is part of the livability agenda, but it is also a medium-term agenda. Age and roadworthiness rules are safety and emissions standards, not ownership quotas; they should apply equally to all vehicles and be phased with support for affected owners.
-
-### 2.3 Enforcement is selective and fines are unrealistic
-
-The current law is the Land Transport Act (Act No. 16/2026), in force since 1 October 2026. It sets a general fine range of MVR 100 to MVR 100,000. Parking against traffic signs attracts MVR 500. Parking in prohibited areas such as school gates, bus stops and junctions attracts MVR 1,500. Parking in an accessible slot attracts MVR 2,000 for a first offence, rising to MVR 2,500 and MVR 3,000. Parking or driving on pavements attracts MVR 750. Failing to stop at a zebra crossing attracts MVR 1,500.
-
-The Act also provides that repeat offences escalate, that unpaid fines of MVR 5,000 or more can lead to licence voiding, and that fines above MVR 10,000 can be converted to community service. It introduces a penalty-points system and a complaints and refund mechanism.
-
-The problem is not that the law is silent. The problem is that the fines are high relative to the scale of the problem and the likelihood of detection. When enforcement is selective, a high fine becomes a lottery. Many people do not pay. The result is neither deterrence nor revenue.
-
-Implementation is not automatic. Traffic police, road managers, and local councils have reported practical difficulties in applying the new Act consistently, including unclear procedures and weak inter-agency coordination. The warden corps, the SOPs, and the decision-rights table in this document are the operational response. They should be in place before fines are increased or new restrictions are enforced.
-
-The existing 10-foot corner rule is a good example. The rule exists, but it is not enforced. This document therefore focuses on enforcement and proportionality, not on inventing a new rule.
-
-### 2.4 Parking, abandoned vehicles, and the garage letter
-
-The city has too few parking spaces, but it also has vehicles that are abandoned or parked for long periods. Clearing these vehicles would create space quickly. The current practice of destroying unclaimed vehicles should be replaced with public notice, storage, and auction.
-
-The garage letter requirement is another distortion. It requires a vehicle owner to show access to a garage or off-street space, but it does not prevent vehicles from being parked on the road. It creates a rent-creation risk: a private intermediary can charge for a document that does not verify road use, and the fee is a transaction cost for everyone else. The document does not have complaint or case data to quantify that rent, so it treats the problem as a design flaw rather than an accusation against named businesses. This document recommends abolishing the garage letter, not capping ownership, and replacing it with a paid resident parking permit for on-street space.
-
-### 2.5 Taxis are licensed but underused
-
-Taxi centres currently collect monthly fees but do not function as dispatch operators. Drivers find passengers visually or through apps. The result is a fleet that is licensed but underused, while passengers face refusals for short or less profitable trips.
-
-The IUM study did not solve this problem. This document does not require every taxi centre to become a dispatch operator, because most do not have the radios or systems to do it. It requires app-based metering with a published fare cap, publishes an open app data standard, runs an automatic dispute-resolution platform through the GMTMO, and requires centres to provide a defined service or stop charging fees. Route logging, a refusal offence, and taxi ranks are part of the package.
-
-### 2.6 Heavy vehicles and loading
-
-Heavy vehicles and loading activity compete with passenger traffic at the worst times. Earlier loading rules were reported to produce positive results; the source and evaluation are not cited in the IUM report, so this document treats the claim as a working assumption to be tested in the pilot. This document reinstates a clear schedule and adds predictable heavy-vehicle windows. The aim is not to ban goods movement. It is to move it to times when it does not worsen the peak.
-
-### 2.7 Government fleets
-
-The state is a major vehicle owner. Many ministries and departments provide dedicated cars to senior officials, even when those officials have personal vehicles. Pooling state vehicles would remove a visible source of congestion and signal that the government is serious about the plan. This is a political decision, but it is also a practical one.
-
-### 2.8 Equity
-
-The current system imposes the highest costs on those with the least power: pedestrians, children, older people, people with disabilities, and low-income commuters. A livability agenda must protect them. That is why the night protocol keeps safety exceptions, why community service is available for minor offences, why resident permits are priced, and why pedestrian streets keep emergency access at all times while allowing waste, delivery and disability access at set times.
-
-Pedestrianization and parking reform can also raise rents and displace low-income residents. The Council should monitor rents, business turnover, and displacement, and link redevelopment to affordable housing where it has leverage. Motorized access must remain for people with disabilities and older people who cannot walk long distances. Tourism depends on deliveries and visitor access, so pedestrian streets need freight windows, drop-off points, and consultation with the tourism sector.
-
-### 2.9 Ownership, use, and rent extraction
-
-This document does not propose numerical limits on vehicle ownership. Vehicles are already expensive, and most households ration their own purchases by what they can afford and manage. A legal cap or quota would freeze today’s distribution: people who already own a vehicle would hold a scarce right, and future residents would have to buy that right from them. That transfers wealth to existing owners and turns them into rent extractors. It also protects current generations at the expense of future ones.
-
-The alternative is to manage **use**, not ownership. Charge for the kerb space a vehicle occupies, enforce safety and emissions standards that apply equally to everyone, and allocate road space to the highest-value uses. Parking permits should be a charge for on-street space, not a title to own a vehicle, and they should not be tradable. This document applies the charge to four-wheeled vehicles. Motorcycles are treated as essential low-cost mobility: they use free designated bays and are managed through footpath, clearway, and abandoned-vehicle enforcement rather than a permit charge.
-
-Managing use is not the same as rationing ownership. Some measures — roadworthiness, parking supply limits, and the 1:1 surface-bay rule — do constrain how vehicles are used. But they apply to everyone, are priced or regulated openly, and do not create a legal right that existing owners can sell to future owners. The 1:1 rule is a parking-supply rule, not an ownership cap. It retires only legal marked surface bays, not informal footpath parking, and it includes a transition buffer so that it does not reduce usable free motorcycle parking before replacement capacity is available.
-
-This also explains why the document abolishes the garage letter: it is a private rent extracted by garage owners, not a real check on ownership or road use.
+**The test is not a slogan. It is a clear footpath, a fair notice, a working taxi fare, and a parking space that is actually used.**
 
 ---
 
-## 3. What the IUM study found
+## 2. About this document
+
+This is an independent paper. It looks at traffic in the Greater Male’ Region. It uses the Islamic University of Maldives (IUM) study from March 2025, the Land Transport Act (Act No. 16/2026), the Taxi Regulation (2022/R-132), the Parking Regulation (2021/R-150), and ideas developed for this project. It is not endorsed by IUM, Male’ City Council, the Greater Male’ Transport and Mobility Office (GMTMO), or any other agency. The legal annex gives drafting ideas, not legal advice.
+
+The paper does not pretend that every number is settled. Where a number is contested or unclear, we say so. Annex A lists what needs checking.
+
+You can read the main paper on its own. There are also separate notes on motorcycle parking and enforcement, on wardens, on hiring, and on the survey. A Dhivehi summary, a Dhivehi enforcement charter and a Dhivehi survey are available too. The Dhivehi survey should be the main field version. Use the English version for people who do not read Dhivehi.
+
+We write “per cent” in the text and “%” in tables. Distances are in km and km². We keep the old “10-foot corner rule” and explain once that 10 feet is about 3 m.
+
+### 2.1 Evidence key
+
+We use four tags:
+
+- **(L) Law or policy.** Check the current text before you quote it.
+- **(R) Reported.** A news story, official report or organisation says so. Find the original source before you rely on it.
+- **(A) Author’s view or planning assumption.** This is our judgement or a working assumption, not proof.
+- **(U) Unverified.** We do not use it as a fact.
+
+### 2.2 Corrections to earlier drafts
+
+This version builds on v1.8. It adds an introduction before the executive summary, moves the reader’s guide after the summary, and makes the executive summary and measure introductions fuller. No facts or proposals have changed. 
+
+Earlier versions promised a timetable and named lead agencies. We removed those. The paper has not been accepted, and no institution has agreed to act. A timetable or a named lead would be a promise we cannot keep. The version history at the end lists the changes.
+
+### 2.3 What this document does not propose
+
+- We do not cap how many vehicles a person may own.
+- We do not propose a new congestion charge.
+- We do not charge motorcycles to park in free marked bays.
+- We do not tow cars without notice or without a safe place to store them.
+- We do not close streets to cars without consultation and without keeping access for emergencies, waste, deliveries and disabled people.
+- We do not set ticket quotas for wardens.
+- We do not remove safety rules at night.
+- We do not promise money we do not have.
+- We do not ban a nationality from owning or using a vehicle. The cycle-taxi rule is a licensing rule. It must be checked against the Constitution, the Immigration Act and labour law.
+- We do not take away existing vehicle rights without a law.
+- We do not propose a new city or a big road-building programme.
+
+### 2.4 Key terms
+
+Here is what we mean by the words we use.
+
+- **Livability:** being able to get to work, school, the clinic and public spaces without fear, high cost or long delays.
+- **Minor parking:** a car left in an ordinary kerb space, or in a marked bay after its time is up, where it does not block anyone or create a safety risk.
+- **Obstruction:** a vehicle blocking a lane, footpath, crossing, bus stop, school or hospital gate, corner, emergency route, or a road that only one vehicle can pass at a time.
+- **Safety violation:** parking or driving on a zebra crossing, pavement, accessible slot, school gate or other banned area; parking within 10 feet (about 3 m) of a corner; or a moving-traffic safety offence.
+- **Resident parking permit:** a yearly permit for one named resident, one four-wheeled vehicle and one home address. It lets that person use a marked resident bay during permit hours. It cannot be sold or transferred.
+- **Surface bay:** a legal marked parking space on the road or in a surface car park. It does not include an informal spot on a footpath or a corner.
+- **Vertical (machine) motorcycle parking:** a machine that stacks motorcycles above one another to fit more bikes into a small space.
+- **Garage letter:** a letter that says a vehicle owner has a garage or off-street space. The paper proposes to abolish it. It does not prove how the vehicle is actually used on the road.
+- **Licensed taxi:** a taxi with a current licence that meets the active-taxi and service rules. A private car used for the occasional app trip is not a licensed taxi.
+- **Cycle taxi:** a pedal or pedal-assist rickshaw that carries passengers for hire. The paper proposes registration, a numbered plate, a photo badge and a citizenship rule.
+- **General-budget floor:** the minimum amount the government budget must provide for the warden corps. Fines, permits and parking fees only top it up.
+- **Warden (authorised officer):** a civilian officer who can watch, record and issue notices for parking, footpath, bus-stop, school-gate and clearway offences.
+- **GMTMO:** the Greater Male’ Transport and Mobility Office.
+- **MIRA:** the Maldives Inland Revenue Authority.
+- **PSIP:** the Public Sector Investment Programme.
+- **SDFC:** the Small and Medium Enterprise (SME) Development Finance Corporation.
+- **ANPR:** automatic number-plate recognition.
+- **O&M:** operations and maintenance.
+- **KPI:** key performance indicator.
+- **NDC:** Nationally Determined Contribution.
+
+---
+
+## 3. The problem
+
+Think about a normal day in Male’. You walk to the clinic. The footpath is blocked by a motorcycle. You step onto the road. A car passes too close. You wait for a taxi. The driver asks where you are going, then says no. You try to park near your home. You circle the block.
+
+That is what this paper is about. Greater Male’ is small and crowded. Male’ is about 2 km². Hulhumale’ is growing fast. Villimale’ is small and linked by ferry. The roads are narrow. We cannot build our way out of this. We have to use the space we have better (A).
+
+### 3.1 Too many vehicles on too little road
+
+The IUM study counted about 119,000 vehicles (R). About 103,300 are motorcycles. There are 7,505 cars, 2,050 pickups, 1,374 vans, 1,473 battery scooters and about 3,400 other vehicles. Motorcycles are about 87 per cent of the fleet.
+
+Customs data in the study show about 150,074 vehicles imported between 2014 and 2024. Of those, 96,078 were motorcycles and 7,789 were cars. The study expects about 27,500 more motorcycles by 2032 as new riders reach driving age (R).
+
+This is not a car-versus-pedestrian story. Motorcycles are the main mode. Any serious policy has to deal with them.
+
+The road network is small. The study counted 266 roads in Male’, 244 in Hulhumale’ and 39 in Villimale’. Male’ has about 0.308 km² of driving space. Vehicles take up about 82 per cent of road space. Pedestrians get about 18 per cent (R).
+
+Parking is two different problems. Motorcycles have 132,230 parking slots, about 1.3 per motorcycle. But the study does not say how many are legal marked bays and how many are informal spots (R/U). So the issue is not the total number of slots. It is where the bikes park and whether the space is legal. Cars are genuinely short of space: 7,163 car slots for about 10,929 four-wheeled vehicles, or about 0.66 per vehicle (R).
+
+A 2026 media report says Hulhumale’ had about 64 per cent of national traffic accidents in the first seven months of 2026 (R/U). We should check that with Police data. If it is right, Hulhumale’ needs priority.
+
+### 3.2 An ageing and unsafe fleet
+
+The study found that 71,868 vehicles did not have current roadworthiness. That is 76.5 per cent of the vehicles that need it (R). The study also estimated that a 15-year age limit would leave about 85,633 vehicles. Roadworthiness testing would set a ceiling of about 100,175. These numbers use different methods. The 71,868 is the current gap. The 100,175 is a method-based ceiling. The fleet is bigger than the ceiling. We do not use either number as a target (R).
+
+Older vehicles pollute more and break down more. Breakdowns and bad parking make traffic worse. A cleaner, safer fleet is part of the plan. But it is a medium-term job. Age and roadworthiness rules are safety and emissions standards, not ownership quotas. They should apply to everyone and come with support for affected owners (A).
+
+### 3.3 The rules exist, but enforcement is a lottery
+
+The current law is the Land Transport Act (Act No. 16/2026). It came into force on 1 October 2026 (L). It sets fines from MVR 100 to MVR 100,000. Parking against a traffic sign is MVR 500. Parking at a school gate, bus stop or junction is MVR 1,500. Parking in an accessible slot is MVR 2,000 for a first offence, then MVR 2,500 and MVR 3,000. Parking or driving on a pavement is MVR 750. Failing to stop at a zebra crossing is MVR 1,500.
+
+The Act also says repeat offences escalate. Unpaid fines of MVR 5,000 or more can lead to licence voiding. Fines above MVR 10,000 can be converted to community service. There is a penalty-points system and a complaints and refund process (L).
+
+So the law is not silent. The problem is that the fines are high and the chance of being caught is low. When enforcement is random, a fine feels like a lottery. Many people do not pay. That is not deterrence, and it is not revenue (R/A).
+
+Applying the new Act is also hard. Traffic police, road managers and local councils have reported unclear procedures and weak coordination (R/A). The warden corps and the standard operating procedures in the companion manual are meant to help. They should be in place before fines go up or new rules start.
+
+The 10-foot corner rule is a good example. The rule exists. It is not enforced (L/A). So this paper focuses on enforcement and fair penalties, not on inventing a new rule.
+
+### 3.4 Parking, abandoned vehicles and the garage letter
+
+The city has too few parking spaces. It also has cars that are abandoned or parked for weeks. Clearing them would free space quickly. Today, unclaimed vehicles are destroyed. The paper suggests public notice, storage and auction instead (R/A).
+
+The garage letter is another problem. It asks a vehicle owner to show a garage or off-street space. But it does not stop the car from being parked on the road. A private middleman can charge for a letter that does not prove how the car is used (A). We do not have complaint or case data to measure that rent. So we treat it as a design flaw, not an accusation against named businesses.
+
+The paper suggests abolishing the garage letter. It does not cap ownership. It replaces the letter with a paid resident parking permit for on-street space.
+
+### 3.5 Taxis are licensed but underused
+
+Taxi centres collect a monthly fee. But many do not dispatch trips or manage a fleet. Drivers find passengers by looking around or through apps. Passengers get refused for short or less profitable trips (R/A).
+
+The IUM study did not solve this. The paper does not ask every centre to become a dispatch operator. Most do not have the radios or systems. Instead, it asks for app-based metering with a published fare cap, an open app data standard, a simple dispute platform, and a defined service from centres. Route logging, a refusal rule and taxi ranks are part of the package (A).
+
+### 3.6 Heavy vehicles and loading
+
+Heavy vehicles and loading compete with passenger traffic at the worst times. Earlier loading rules were reported to work, but the study does not cite the source or the evaluation. So we treat that as a working assumption to test in a pilot (A/R).
+
+The paper brings back a clear schedule and adds predictable heavy-vehicle windows. The aim is not to ban goods. It is to move them to times when they do not make the peak worse.
+
+### 3.7 Government fleets
+
+The state is a big vehicle owner. Many ministries and departments give dedicated cars to senior officials, even when those officials have their own cars. Pooling those vehicles would reduce traffic and show that the government is serious about the plan. This is a political decision. It is also a practical one (A).
+
+### 3.8 Equity
+
+The current system hurts the people with the least power: pedestrians, children, older people, disabled people and low-income commuters. A livability plan has to protect them (A).
+
+That is why the night protocol keeps safety exceptions. It is why first-time minor offenders can do community service. It is why resident permits are priced. It is why pedestrian streets keep emergency access at all times and allow waste, delivery and disability access at set times.
+
+Pedestrianization and parking reform can also raise rents and push low-income residents out. The Council should watch rents, business turnover and displacement. It should link redevelopment to affordable housing where it can. Disabled and older people must still be able to get around. Tourism needs deliveries and visitor access. So pedestrian streets need freight windows, drop-off points and talks with the tourism sector (A).
+
+### 3.9 Why we should manage use, not ownership
+
+This paper does not limit how many vehicles a person may own. Vehicles are already expensive. Most households buy what they can afford and manage. A legal cap or quota would freeze today’s distribution. People who already own a vehicle would hold a scarce right. Future residents would have to buy that right from them. That transfers wealth to existing owners. It also protects today’s generation at the expense of the next (A).
+
+The alternative is to manage **use**, not ownership. Charge for the kerb space a car uses. Enforce safety and emissions standards for everyone. Give road space to the highest-value uses. A parking permit should be a charge for on-street space, not a title to own a vehicle. It should not be tradable. This paper applies the charge to four-wheeled vehicles. Motorcycles are different. They are essential, low-cost mobility. They use free marked bays. We manage them through footpath, clearway and abandoned-vehicle enforcement, not a permit charge (A).
+
+Some measures do limit how vehicles are used: roadworthiness, parking supply limits and the 1:1 surface-bay rule. But they apply to everyone. They are priced or regulated openly. They do not create a legal right that existing owners can sell. The 1:1 rule is a parking-supply rule, not an ownership cap. It retires only legal marked surface bays, not informal footpath parking. And it has a transition buffer, so free motorcycle parking does not shrink before replacement capacity is ready (A).
+
+This is also why the paper abolishes the garage letter. It is a private rent for garage owners, not a real check on ownership or road use.
+
+### 3.10 What the study found
 
 The IUM report, *Assessment to Determine Vehicle Restrictions in the Greater Male’ Region (GMR)*, was commissioned by Male’ City Council at a cost of MVR 625,700 and was expected to be completed within 120 days. It was published in March 2025. It used desk review, surveys, interviews, parking counts, road-space analysis, and comparisons with other countries.
 
@@ -179,288 +276,267 @@ The IUM report, *Assessment to Determine Vehicle Restrictions in the Greater Mal
 | IUM proposed van reduction | 1,374 to 1,027 |
 | IUM proposed total fleet | About 89,413 (the four reduced categories sum to 84,688; about 4,725 industrial and other vehicles are not reduced) |
 
-**Source note.** Page and table references are to the IUM report. Fleet and parking: pp. 3–4 and Table 10 (p. 28). Import and fleet reconciliation: Table 34. Roadworthiness: pp. 3–4 and Table 18. Proposed reductions: Table 51. The 119,093 and 119,472 totals are both in the study; the difference is not explained, so this document uses “about 119,000”.
+**Source note.** The IUM report is the single source for the fleet, parking and road figures here (R); the study itself has gaps and the figures should be treated as the best available count, not a settled inventory. Page and table references are to the IUM report. Fleet and parking: pp. 3–4 and Table 10 (p. 28). Import and fleet reconciliation: Table 34. Roadworthiness: pp. 3–4 and Table 18. Proposed reductions: Table 51. The 119,093 and 119,472 totals are both in the study; the difference is not explained, so this document uses “about 119,000”.
 
 The study’s long-term proposal is a vehicle-restriction regime based on population, road space, parking slots, vehicle age, and roadworthiness. This document does not adopt the proposed numerical caps. It uses the study as evidence on the scale of the problem and focuses on managing use, road space, and safety. The immediate task is to recover space, restore order, and fix the taxi and enforcement systems so that any larger reform can work without turning existing owners into rent extractors.
 
-**How to read the figures.** Most quantitative claims in this document come from the IUM study or from planning assumptions. They are labelled as study estimates, planning ceilings, or indicative cost bands, and they are not a substitute for a current baseline. Vertical parking scale, fine levels, and revenue projections are provisional until the data plan in section 9 is complete. Where a figure is a ceiling, it is not a target. Cost bands in section 8 are indicative totals over the 24-month track; they are not a six-month budget. The document does not repeat these qualifications at every paragraph.
+**How to read the figures.** Most numbers here come from the IUM study or from our own planning. We label them. The vertical parking numbers, fines and revenue are provisional until the data plan in section 10 is done. A ceiling is not a target. Cost bands in section 8 are rough, not budgets. We do not repeat this in every paragraph.
 
 ---
 
-## 4. The legal and institutional baseline
+## 4. Legal and treaty frame
 
-### 4.1 Land Transport Act (Act No. 16/2026)
+Here are the laws and policies that matter. Each point has a tag. Check the current law before you rely on it.
 
-The Act came into force on 1 October 2026. It repealed the previous Land Transport Act and introduced a new penalty framework, a penalty-points system, and a complaints and refund mechanism.
+- **The Land Transport Act (Act No. 16/2026)** (L). It came into force on 1 October 2026. It sets fines from MVR 100 to MVR 100,000. Parking against a sign is MVR 500. Parking at a school gate, bus stop or junction is MVR 1,500. Parking in an accessible slot is MVR 2,000 for a first offence, then MVR 2,500 and MVR 3,000. Parking on a pavement is MVR 750. Failing to stop at a zebra crossing is MVR 1,500. The Act also has penalty points and a complaints and refund process. Repeat offences escalate. Unpaid fines of MVR 5,000 or more can lead to licence voiding. Fines above MVR 10,000 can be converted to community service. Check the current amendments before quoting.
 
-Key provisions relevant to this document:
+- **The Parking Regulation (2021/R-150), section 7** (L). It says a vehicle cannot stay in a public parking space for more than seven days. After that, the police can remove it. This is the legal basis for removing abandoned and long-parked vehicles.
 
-- General fines range from MVR 100 to MVR 100,000.
-- Parking against traffic signs: MVR 500 per offence.
-- Parking in prohibited areas, including school gates, bus stops and junctions: MVR 1,500 per offence.
-- Parking in an accessible or special-needs slot: MVR 2,000 for a first offence, MVR 2,500 for a second, and MVR 3,000 for a third.
-- Parking or driving on pavements: MVR 750.
-- Failing to stop at a zebra crossing: MVR 1,500.
-- Unpaid fines of MVR 5,000 or more can lead to licence voiding and vehicle towing or clamping.
-- Fines above MVR 10,000 can be converted to community service.
-- The Act creates a penalty-points system and a fine complaints and refund process.
+- **The Taxi Regulation (2022/R-132)** (L). It requires taxi centres to provide a 24-hour service and keep a list of active vehicles. In practice, it does not make them dispatch trips. The paper builds on this by asking for app metering, an open data standard, a dispute platform and a defined service from centres.
 
-This document proposes targeted amendments to lower the parking fines, extend community service to minor parking offences, create the red-tag scheme, and provide a compensation order for vehicle owners whose vehicles are moved or used without consent.
+- **The Greater Male’ Transport and Mobility Office (GMTMO)** (L). The President set it up on 12 July 2026 under Article 116(a) of the Constitution. It works under the Ministry of Economic Development, Transport and Trade. Its job includes cutting congestion, modernising the transport network, developing parking and advising on vehicle numbers.
 
-### 4.2 Regulation on Parking of Land Vehicles (2021/R-150)
+- **Who does what** (L). The Male’ City Council handles local government, parking, permits, enforcement coordination and public communication. The Ministry of Transport handles policy, regulations, taxi licensing, road standards and heavy-vehicle rules. The Police handle traffic enforcement, red tags, towing and safety. The Taxi Board handles taxi licensing and discipline. MIRA collects fines and handles community-service referrals and instalments. The Ministry of Finance handles state fleet right-sizing and the budget. The Health and Education ministries handle school and hospital access and travel plans. The People’s Majlis decides Act amendments. The Attorney General drafts. Hulhumale’ and Villimale’ councils and HDC handle regional measures, land and local enforcement. The data protection authority handles privacy. This paper does not assign a lead.
 
-The Regulation on Parking of Land Vehicles caps continuous parking in a designated public parking space at seven days and allows the police to remove the vehicle after that. It is the existing legal basis for the abandoned and long-parked vehicle measure in this document. The regulation should be read together with the Land Transport Act’s parking offences and the Council’s parking-zone rules.
+- **National policy** (L/R). The Third Nationally Determined Contribution (NDC) from 2025 sets an economy-wide greenhouse-gas cut for 2035, if international support is available. Walking, cycling, public transport and demand management all help. The Strategic Action Plan 2019–2023 and the National Road Safety Action Plan 2019–2023 have expired. We use their targets only as history, not as a legal mandate. Check the successor plans before any budget request.
 
-### 4.3 Taxi Regulation (2022/R-132)
+- **Privacy and data** (L/U). We do not know yet which data protection law applies. Check it before using ANPR, body cameras, national-ID-linked permits or trip logging. If there is no complete system, each scheme needs its own legal basis and a privacy impact assessment.
 
-The Taxi Regulation requires taxi centres to provide a 24-hour service and to maintain a list of active vehicles. It does not, in practice, require centres to dispatch trips. This document builds on the existing framework by requiring app-based metering, an open data standard, a dispute-resolution platform, and defined services from centres, while allowing centres to continue as administrative or licensing bodies or to integrate with an approved app.
+- **Cycle taxis** (L). The paper suggests that only Maldivian citizens may hold a cycle-taxi licence. Check this against the Constitution, the Immigration Act and labour law before enforcing it. It is a licensing rule. It is not a general ban on vehicle ownership or use.
 
-### 4.4 Greater Male’ Transport and Mobility Office (GMTMO)
+- **International examples** (R). The Madrid, Singapore and Paris examples in section 6 are reported practice, not legal obligations. We use them for ideas, not for copying.
 
-The President established the Greater Male’ Transport and Mobility Office on 12 July 2026 under Article 116(a) of the Constitution. It operates under the Ministry of Economic Development, Transport and Trade and is guided by a governing board. Its mandate includes formulating and implementing programmes to reduce traffic congestion, modernising the transport network, developing parking facilities, and advising on policies to manage vehicle numbers.
+## 5. The policy package
 
-The GMTMO is the natural coordinator for the taxi, parking, and mobility measures in this document.
+This section sets out seventeen measures. Some are split into parts: P2 has P2a and P2b; P13 has P13a and P13b. Each measure follows the same five steps: **why it is needed**, **what it does**, **safeguards**, **key indicators** and **cost**. The order matters: problem, solution, protection, measurement, money. Costs are planning estimates, not budget figures. The numbers are for navigation. They do not mean one measure must come before another.
 
-### 4.5 Other institutions
+### 5.1 Design rules
 
-- **Male’ City Council:** local lead, parking, permits, enforcement coordination, public communication.
-- **Ministry of Transport** (shorthand for the Ministry of Economic Development, Transport and Trade): policy, regulations, taxi licensing, road standards, heavy vehicle rules.
-- **Maldives Police Service:** traffic enforcement, red tags, towing, safety.
-- **Taxi Board:** taxi licensing and discipline.
-- **Maldives Inland Revenue Authority (MIRA):** fine collection, community service referrals, instalments.
-- **Ministry of Finance:** state fleet right-sizing, budget, savings.
-- **Ministry of Health and Ministry of Education:** school and hospital access, travel plans.
-- **People’s Majlis:** the decision-maker for Act amendments; the Attorney General drafts the bill.
-- **Hulhumale’ and Villimale’ councils, and HDC:** regional measures, land, and local enforcement.
-- **Data protection authority or the applicable regulator:** confirmation of the legal basis for ANPR, body cameras, national-ID-linked permits, and trip data.
+The measures follow eight simple rules (A). They are not a timetable. They describe how the ideas fit together.
 
-### 4.6 Alignment with national policy
+1. **Use the rules we already have.** The 10-foot corner rule, the pavement rule, the bus-stop rule and the school-gate rule are already law. Publish them. Say where and when they will be enforced. Then enforce them.
+2. **Make fines fair.** Lower fines for minor parking. Keep safety fines high. Let people do community service for a first minor offence if a fine would be too hard to pay. These changes need amendments or regulations; they cannot be done by a circular.
+3. **Free up road space where we can.** Abandoned cars, long-parked cars and illegal parking are the quickest wins.
+4. **Fix the taxi system.** Dispatch, metering, ranks and refusal rules are possible. Metering and the refusal offence need regulations or amendments.
+5. **Put people first.** Pedestrians, children, older people and disabled people come first.
+6. **Make government lead by example.** Pool state vehicles and publish how much they are used.
+7. **Use data and publish it.** Start with the IUM study. Add a public survey. Ask agencies for their data.
+8. **Do not cap ownership. Charge for use.** No vehicle caps, quotas or tradable ownership rights. Charge for kerb space. Enforce safety standards for everyone.
 
-This document should be framed as implementation of existing national priorities, not as a separate agenda. The Third Nationally Determined Contribution (2025) is directly relevant: it sets an economy-wide greenhouse-gas reduction commitment for 2035, conditional on international support, and walking, cycling, public transport and demand management all contribute to it.
+### 5.2 The measures
 
-The Strategic Action Plan 2019–2023 and the National Road Safety Action Plan 2019–2023 have both expired. This document uses their targets only as historical benchmarks and does not rely on them for legal mandate. Before any budget submission, the Council should confirm the successor plans and cite them instead. Aligning requests with current frameworks improves the chance of accessing climate, transport and road-safety funding.
+### P1 — Night-time enforcement protocol
 
-### 4.7 What other cities did
+**Why it is needed.** At night, the city cannot tow or fine every car. Enforcement is patchy, so residents never know what will happen. A driver who comes home late may get a ticket one night and nothing the next. That is not fair, and it does not teach anyone the rule. (R/A)
 
-International examples are useful for principles, not for copying. Three are especially relevant.
+**What it does.**
 
-| City | What it did | What worked | What to adapt for Male’ |
-|---|---|---|---|
-| Madrid | Phased pedestrianization and low-emission zones under Madrid 360 | Public satisfaction rose after implementation; many businesses that feared lost custom later expected sales to rise | Phase the rollout, communicate early, monitor traffic displacement, and retain access for people who cannot walk far |
-| Singapore | Long-term integrated planning and the Friendly Streets programme, with sustained funding for sheltered walkways and wider footpaths | Integrated planning and a long funding horizon | Build a permanent inter-agency body and a multi-year budget line; design for heat and rain |
-| Paris | A large protected cycling programme, with reported investment of over EUR 250 million for 2021–2026 | Measured increases in cycling where protected networks were built | Treat active mobility as core infrastructure; protect the network from motor traffic |
+- From 22:00 to 08:00, go easy on **minor parking** only. Minor parking means a car in an ordinary kerb space, or in a marked bay after its time, where it does not block anyone or create a safety risk.
+- Do not go easy on obstruction, footpath parking, zebra crossings, school or hospital gates, bus stops, corners, narrow-road clearways, resident bays during permit hours, or taxi stands.
+- Publish the rules. Mark the places. Tell wardens and police.
 
-Three cautions follow from the evidence:
+**Safeguards.** Full enforcement stays at all safety and access locations. The night rule only covers minor parking. It does not weaken obstruction or safety rules. Publish in Dhivehi and English before it starts. (L/A)
 
-1. **Expect initial opposition.** Business groups often fear lost custom before a scheme opens. Pilots, before-and-after sales data, and clear communication reduce that fear.
-2. **Watch displacement.** Traffic and parking can move to nearby streets. Monitor surrounding areas, not just the scheme boundary.
-3. **Do not promise property-value gains.** The evidence is mixed: some United States studies find a premium, while some Asian studies find a negative or no correlation. The case should rest on access, health, safety, and business footfall, not on asset appreciation. Specific studies should be added to the source list before publication.
+**Key indicators.** Morning clearance rate; safety violations; complaints about night obstruction.
 
-For Male’, the main lesson is to adapt, not imitate. A motorcycle-dominated, island, tourism-dependent city cannot copy a continental pedestrianization model. It needs a phased, monitored, locally costed approach.
+**Cost.** Low: signs, training, public information. Rough planning estimate (A), not a budget figure.
 
----
-
-## 5. The 6-month action plan
-
-### 5.1 Principles
-
-1. **Enforce what already exists — and say how, where, and when.** The 10-foot corner rule, the pavement rule, the bus-stop rule, and the school-gate rule are already law. The first task is to publish the rules, the penalties, and the enforcement schedule, then apply them consistently.
-2. **Make enforcement proportional — but do not promise it by administrative fiat.** Lower fines for minor parking, keep higher fines for safety, and use community service where a fine would be unpayable. Lower fines, the red tag and community service for minor parking are statutory changes, not administrative ones; they are scheduled on the 6–18 month track.
-3. **Recover road space quickly.** Abandoned vehicles, long-parked vehicles, and illegal parking are the fastest wins.
-4. **Fix the taxi system.** Dispatch, metering, ranks, and refusal rules are within reach, but metering and the refusal offence need regulations or amendments.
-5. **Protect vulnerable users.** Pedestrians, children, older people, and people with disabilities come first.
-6. **Make government lead by example.** Pool state vehicles and publish utilisation.
-7. **Use data and publish it.** Start with the IUM study, add a public survey, and request agency data.
-8. **Do not ration ownership; price use.** No numerical vehicle caps, quotas, or tradable ownership rights. Charge for kerb space and enforce safety standards that apply to everyone.
-
-### 5.2 Measure summary
-
-| # | Measure | Phase | Legal route | Lead | Indicative cost band | Main KPI |
-|---|---|---|---|---|---|---|
-| 1 | Night-time enforcement protocol | 0–3 months | Administrative | Council, Police | Low | Morning clearance rate; safety violations |
-| 2 | Proportional fines, community service, red tags, and warden corps | Wardens 0–6; fines/red tags/community service 6–18 | Mixed | Police, MIRA, Council | High (warden corps recurring) | Payment rate; repeat offences; warden coverage |
-| 3 | Abandoned and long-parked vehicle removal | 0–3 months | Administrative (2021/R-150) | Council, Police | Low–Medium | Vehicles removed; road space freed |
-| 4 | Auction of unclaimed vehicles | 0–3 months | Administrative/regulation | Council, Police | Low | Auction revenue; vehicles reclaimed |
-| 5 | Garage-letter abolition | 6–12 months | Regulation or Act | Ministry of Transport, Council | Low | Complaints; registration time; irregular payments |
-| 6 | Four-wheel resident parking permits (rationed) | Pilot 3–6; city-wide 6–24 | Regulation | Council | Low | Permit compliance; zone occupancy; revenue |
-| 7 | Published enforcement rules and schedule | 0–3 months | Administrative | Council, Police | Low | Schedule adherence; public awareness; clearance time |
-| 8 | App-based taxi metering and fare cap | Publish 3–6; rollout 6–24 | Regulation | Ministry of Transport, Taxi Board | Medium | Fare compliance; trips with a receipt; overcharging complaints |
-| 9 | Open app standards and dispute platform | 3–24 months | Regulation | Ministry of Transport, GMTMO | Medium | Compliant apps; dispute resolution time; refusal complaints |
-| 10 | Taxi centre accountability and fleet management | 3–24 months | Regulation | Ministry of Transport, Taxi Board, GMTMO | Low–Medium | Centre service compliance; active taxis; register completeness |
-| 11 | Licensed-taxi compact: benefits and duties | 3–24 months | Regulation and budget | Ministry of Transport, Taxi Board, GMTMO, Council | Medium (benefits costed in §8) | Driver retention; unprofitable-trip coverage; welfare enrolment |
-| 12 | Cycle taxis | Registration 3–6; licensing 6–12 | Regulation or Act | Council, Ministry of Transport, Police | Low | Licensed cycle taxis; citizen drivers; safety-check compliance |
-| 13 | Vertical motorcycle parking and supporting measures | Survey 0–6; pilot 6–18; scale 18–24 | Administrative/regulation | Council, GMTMO, Ministry of Transport | High | Spaces built; utilisation; free bays; surface bays retired |
-| 14 | Heavy vehicle and loading windows | 3–6 months | Administrative/regulation | Ministry of Transport, Police | Low | Compliance; loading violations; pedestrian delay |
-| 15 | Road width and emergency access standard | Audit 0–6; upgrades 18–24; five-year rollout | Regulation | Ministry of Transport, Council | High | km upgraded; emergency response times; footpath compliance |
-| 16 | Pedestrian streets | Trials 18–24; five-year rollout | Administrative/regulation | Ministry of Transport, Council | High | Pedestrian streets; crashes; business turnover; displacement |
-| 17 | State fleet right-sizing (minimum necessary) | Audit 0–6; cut 6–24 | Administrative | Ministry of Finance, Cabinet Office | Low | Fleet size; utilisation; savings |
-
-The table shows seventeen delivery tracks, numbered to match the executive summary. The warden corps and community-service maintenance are supporting institutional measures under Measure 2. Cost bands are indicative totals over the 24-month track, not a six-month budget. The warden corps is High because its recurring annual cost exceeds MVR 5 million, even though its first tranche is smaller.
-
-Supporting measures: school and workplace travel plans, carpool and ride-sharing, public awareness, and a public dashboard.
-
-![Figure 1. Implementation timeline: administrative measures start in months 0–6, statutory measures depend on the Majlis timetable, and capital works extend beyond 24 months.](figures/fig1_timeline.png)
-
----
-
-## 6. The measures in detail
-
-
-### 6.1 Night-time enforcement protocol
-
-**Problem.** Male’ lacks the physical space to tow and fine every vehicle at night. Enforcement is selective, and residents face unpredictable penalties.
-
-**Action.** From 22:00 to 08:00, relax towing and fines for **minor parking** only. “Minor parking” means a vehicle left in an ordinary kerb space or a lawful marked bay beyond its time limit where no safety or access restriction applies. It does not include obstruction, footpath parking, a zebra crossing, a school or public-institution gate, a hospital entrance, a bus stop, a corner, a narrow-road clearway, a marked resident permit bay during permit hours, or a taxi stand.
-
-Continue full enforcement at all times for:
-
-- zebra crossings;
-- school and public-institution gates;
-- blocked roads and emergency access;
-- bus stops;
-- hospital entrances;
-- footpaths, corners and narrow-road clearways;
-- resident permit bays during permit hours;
-- taxi stands and licensed-taxi waiting areas.
-
-Publish the protocol, mark the exempt locations, and brief wardens and police. The protocol does not relax the taxi minor-parking exemption in 6.10; that exemption is limited to ordinary kerb space and marked taxi stands, not safety or resident-bay locations.
-
-**Lead.** Male’ City Council and Maldives Police Service.
-
-**Timeline.** Adopt within 30 days; review after three months.
-
-**Cost band.** Low: signage, training, public communication.
-
-**KPI.** Morning clearance rate; number of safety violations; complaints about night obstruction.
+**Supporting detail.**
 
 **Why it works.** It focuses scarce enforcement capacity on safety and access, while giving residents and businesses a predictable window. It also reduces the risk of confrontation at night.
 
 ---
 
+### P2 — Proportional fines, community service, red tags, and funded warden corps
 
-### 6.2 Proportional fines, community service, red tags, and funded warden corps
+**Why it is needed.** Fines are high, but the chance of being caught is low. When a fine is rare, it feels like a lottery. It punishes the unlucky and lets everyone else off. That is not fair, and it does not raise reliable money. (R/A)
 
-**Problem.** Fines are high, collection is weak, and enforcement is selective. A high fine that is rarely imposed does not deter.
+**What it does.**
 
-**Action.**
+- Lower minor parking fines to MVR 100. Set obstruction at MVR 500. Keep the higher safety fines.
+- Let a first minor offender do community service instead of paying.
+- Use a red tag with photos, a summons and an appeal for clear safety and access violations.
+- Recruit civilian wardens to watch and record offences. Police keep the power to arrest, tow and direct traffic.
+- Publish the results.
 
-1. **Lower the parking fines.** Amend the fine schedule to:
-   - minor parking: MVR 100;
-   - obstruction: MVR 500;
-   - safety violations: MVR 1,000.
-   Keep the existing higher statutory penalties for zebra crossings (MVR 1,500), pavements (MVR 750), accessible slots (MVR 2,000 for a first offence, rising to MVR 2,500 and MVR 3,000), and school gates and other prohibited areas (MVR 1,500). Do not move those offences into a MVR 1,000 tier unless the statutory amount is at least the existing penalty. The tiers are a floor for minor parking, not a cap on safety. A definitions table and offence-to-tier mapping are in 6.7.
+**Safeguards.** Safety fines stay high. Community service has a 40-hour yearly cap, health and disability exemptions, insurance and supervision, and does not replace paid workers. A red tag needs photos, time, location and a summons. Appeals are free and do not increase the fine. A compensation order needs a clear legal basis and a lawyer. No ticket quotas. The lower fines, red tag, community service and compensation order need amendments or regulations. (L/A)
 
-2. **Introduce community service for a first minor parking offence.** Allow a driver to opt for community service instead of a fine. Illustratively, two hours of community service per MVR 100, administered by the Council with MIRA. Eligibility is for a first minor offence; repeat offenders are not eligible. The 40-hour annual cap in 6.20 is a safeguard, not the operating assumption. This is not a soft option; it is a collection mechanism that works when a fine would not be paid.
+**Key indicators.** Payment rate; repeat offences; clearance time; appeal outcomes; public satisfaction.
 
-3. **Introduce the red tag.** A police officer or authorised warden may issue a red tag for an obvious violation:
-   - parking on a zebra crossing;
-   - blocking a road;
-   - parking at a bus stop;
-   - parking at a school or public-institution gate;
-   - parking within 10 feet (about 3 m) of a corner, as the existing rule requires.
+**Cost.** High: wardens, devices, digital system and appeal handling. Rough planning estimate (A), not a budget figure.
 
-   The red tag is a tamper-evident sticker plus a digital record with photographs, time, and location. The notice says the vehicle must not be driven further until the tag is released. Driving it further without release is an offence. The owner is summoned. There is no immediate tow. The driver may **self-release** by acknowledging the notice in the app or by phone, photographing the tag in place, and moving the vehicle; self-release does not cancel the notice or the fine. A warden or police officer may also remove the tag. If the vehicle is not moved within two hours, it may be towed by an authorised tow operator acting under police authority, with the tow recorded. If it is blocking a road or emergency access, it may be towed immediately.
-
-4. **Appeal and compensation.** There is no fee to appeal, and an unsuccessful appeal does not increase the fine; doubling a penalty for exercising a right of appeal is not proposed. The appeal is decided by an independent adjudicator. If the appeal succeeds and the evidence shows that another person moved or used the vehicle without the owner’s consent, the adjudicator should refer the case for prosecution or to the Act’s complaints and refund mechanism. A compensation order must have a clear statutory basis; the adjudicator should not convict or order compensation outside criminal procedure. This element needs counsel before drafting.
-
-5. **Expand capacity.** Recruit civilian parking wardens, with police back-up for safety and towing. Introduce handheld digital enforcement, ANPR where number plates can be read reliably, and a public reporting app. Motorcycle plates are difficult to read automatically, so handheld checks remain the primary tool for two-wheelers. Publish enforcement statistics.
-
-**Lead.** Maldives Police Service, MIRA, and Male’ City Council.
-
-**Timeline.** Administrative measures within 60 days; statutory measures within 6–18 months.
-
-**Cost band.** High: warden corps recurring cost, devices, digital system, adjudication.
-
-**KPI.** Fine payment rate; repeat offences; average clearance time; appeal outcomes; public satisfaction with enforcement.
+**Supporting detail.**
 
 **Legal note.** The lower fines, community service for minor parking, red tag, and compensation order require amendments to Act No. 16/2026 or regulations under it. The appeal-doubling proposal has been removed. The legal annex sets out the drafting elements. The Act’s penalty-points system should be mapped to the same tiers so that repeat safety offences attract points and not only fines.
 
-**Related sections.** The funded warden corps is set out in 6.19, and community service for road maintenance in 6.20. Both support this measure.
+**Related sections.** The funded warden corps is set out in P2a, and community service for road maintenance in P2b. Both support this measure.
 
 ---
 
+### P2a — A funded traffic warden corps
 
-### 6.3 Abandoned and long-parked vehicle removal
+**Why it is needed.** Police traffic capacity is stretched. Parking, footpath, bus-stop, school-gate and clearway offences are under-observed. Many offences are never seen, and the ones that are seen can feel random. (R/A)
 
-**Problem.** Abandoned and long-parked vehicles consume road space and create clutter.
+**What it does.**
 
-**Action.**
+- Recruit civilian wardens to watch, record and issue notices for set offences.
+- Wardens do not arrest, tow or direct moving traffic. Police keep those powers.
+- Start with 20 wardens, 2 supervisors and 1 data officer. Grow to 40 when the data supports it.
 
-- Enforce the existing seven-day limit in the Regulation on Parking of Land Vehicles (2021/R-150), section 7, which caps continuous parking in a designated public parking space and allows the police to remove the vehicle after that.
-- Also treat a vehicle as abandoned where it shows visible neglect, such as flat tyres, debris, or missing parts, even before the full period.
-- Issue a public notice on the vehicle and through the Council’s channels.
-- Tow the vehicle to a named storage yard. The Council must identify the yard, its lease or land status, capacity, security, and annual cost before towing begins; MTCC, Maldives Ports Limited or Council land are candidates.
-- Create a digital reporting channel with photographs and location.
-- Publish monthly figures for vehicles reported and removed.
+**Safeguards.** Wardens are authorised officers with limited powers. Notices need photos, time, location and a number. Body cameras need a privacy policy. There is an independent appeal. Training covers de-escalation, disability awareness and customer service. No fine-based pay. Fund from the general budget, with fines and fees as top-up. (L/A)
 
-**Lead.** Male’ City Council and Maldives Police Service.
+**Key indicators.** Notices issued and paid; repeat offences; appeals; complaints; clearance time; public satisfaction.
 
-**Timeline.** Start within 30 days, provided the storage yard is secured; otherwise start with notices and removal only where a yard is available.
+**Cost.** High: about MVR 12 million a year at full strength. Rough planning estimate (A), not a budget figure.
 
-**Cost band.** Low–Medium: towing, storage yard, digital reporting.
+**Supporting detail.**
 
-**KPI.** Vehicles removed; road space freed; vehicles reclaimed.
+All figures in this section are indicative planning assumptions (A), not budget figures.
 
+**Funding.** The corps needs a general-budget floor, with fines, permits and parking fees as top-up. Tying warden pay to fine money punishes success. If deterrence works, notices fall and the money dries up. The model below therefore does not assume 10,000 permits and does not count machine parking revenue before any facility exists.
 
-### 6.4 Auction of unclaimed vehicles
+| Source | Assumption | Annual revenue (MVR million) |
+|---|---|---:|
+| Fines | 40 wardens x 4 notices/day x 250 days = 40,000; average MVR 250; 65% collection. This is not a ticket target. | 6.50 |
+| Resident permits | About 2,000 four-wheel permits, capped by marked resident bays, average MVR 800 | 1.60 |
+| Parking fees | Initial net, no machine parking surplus | 0.50 |
+| Taxi and other licensing | Conservative | 0.50 |
+| **Revenue-backed total** | | **9.10** |
+| **Recurring cost** | | **12.03** |
+| **General-budget floor required** | | **2.93** |
+| Machine parking surplus | Only after a facility opens; not assumed initially | up to 1.00 |
 
-**Problem.** The current practice of destroying unclaimed vehicles wastes value.
+If the marked-bay count yields fewer than 2,000 permits, the permit line falls and the general-budget floor rises. The Council should use the actual count, not the planning assumption.
 
-**Action.**
+**Downside case.** The base case assumes 40,000 notices and 65 per cent collection. That may be optimistic, and it will fall if compliance improves. The table shows the sensitivity and the budget floor needed.
 
-- Store a towed vehicle for 30 days.
-- If unclaimed, auction it. The owner pays towing and storage costs; auction proceeds offset the costs, and any surplus is handled under public finance rules.
-- Publish monthly figures for vehicles stored and auctioned.
+| Scenario | Notices | Fine collection | Permits | Revenue-backed (MVR m) | Cost (MVR m) | General-budget floor (MVR m) |
+|---|---:|---:|---:|---:|---:|---:|
+| Base | 40,000 | 65% | 2,000 | 9.1 | 12.0 | 2.9 |
+| Downside | 34,000 | 50% | 1,500 | 6.9 | 12.0 | 5.1 |
+| Stress | 28,000 | 50% | 1,000 | 5.3 | 12.0 | 6.7 |
 
-**Lead.** Male’ City Council and Maldives Police Service.
+If early collection data show a shortfall, the Council should pause at 20 wardens, use the Council budget for the balance, or reduce the digital system scope. It should not introduce ticket quotas. The Council should publish the collection rate and adjust the warden count, not set ticket quotas. Quotas create harassment and undermine legitimacy. The Ministry of Finance and MIRA must confirm whether earmarking fine money is legally possible; if it is not, the floor is carried in the Council budget and fine revenue goes to general revenue.
 
-**Timeline.** First auction within 90 days.
+**Legal and governance design.**
 
-**Cost band.** Low: storage and auction.
+- Designate wardens as “authorised officers” under the Land Transport Act or regulations.
+- Limit their powers to prescribed notices; police retain arrest, towing, and moving-traffic powers.
+- Require photographic evidence, time, location, and a unique notice number.
+- Introduce body cameras or recorded audio for interactions, with a privacy policy.
+- Create an independent appeal and complaints route.
+- Train in de-escalation, disability awareness, and customer service.
+- Prohibit performance pay based on the number of fines.
 
-**KPI.** Auction revenue; vehicles auctioned; vehicles reclaimed.
+**Reference.** The job descriptions and SOPs are in the companion warden operations manual, and the recruitment process, selection process, training plan and budget are in the separate hiring plan.
 
+### P2b — Community service for road maintenance
 
-### 6.5 Abolition of the garage letter
+**Why it is needed.** Road and footpath maintenance is underfunded. Minor traffic cases clog the courts, and fines go unpaid. Community service can help with both problems if it is run properly. (R/A)
 
-**Problem.** The garage letter is a rent-creation risk, not a parking policy. It requires a vehicle owner to show access to a garage or off-street space, but it does not prevent on-street parking. A private intermediary can charge for a document that does not verify actual road use, and the fee is a transaction cost for everyone else. The document does not have complaint or case data to quantify the rent, so it treats this as a design flaw rather than an accusation against named businesses.
+**What it does.**
 
-**Action.**
+- Let people do community service for a first minor offence.
+- Send the hours to road and footpath maintenance.
+- Eligible work: potholes, sweeping, drains, signs, painting, planting and beach cleaning.
+- Not eligible: heavy machinery, hazardous materials, electrical work, jobs that replace paid staff, or work without supervision, insurance and protective gear.
 
-- Abolish the garage letter requirement for vehicle registration.
-- Replace it with a transparent registration process that does not depend on a private garage owner’s letter.
-- Publish the registration requirements and the fee schedule.
-- Remove any intermediary role that is not required by law.
-- Replace the letter’s only useful function — proving that a resident has lawful off-street parking — with a self-declaration for the permit priority rule, backed by random audit and penalties for false declarations. Where a declaration is disputed, the Council may require a site check. Abolishing the letter must not remove the evidence needed to put residents with no lawful off-street parking first in the permit queue.
-- Review the transition with the Ministry of Transport and the Council to ensure that no new rent-seeking step is created.
+**Safeguards.** Only where the law allows. Set the rate by regulation. 40-hour yearly cap. No replacement of paid workers. Publish hours and completion. Track injuries. Exemptions for health, disability, caring and distance. Provide transport, water, shade and rest. (L/A)
 
-**Lead.** Ministry of Transport and Male’ City Council.
+**Key indicators.** Hours; completion; tasks; injuries; value of extra work; supervision cost.
 
-**Timeline.** Legal review within 60 days; abolition within 6–12 months.
+**Cost.** Low. Rough planning estimate (A), not a budget figure.
 
-**Cost band.** Low: legal review and system change.
+**Supporting detail.**
 
-**KPI.** Garage-letter complaints; registration processing time; reported irregular payments.
+The indicative value calculation below is a planning assumption (A), not a budget figure.
 
+**Legal route.** Amend the Land Transport Act or its regulations to allow community service for minor parking and traffic offences, or use community service orders under the criminal procedure system for more serious offences. Set the conversion rate by regulation, for example two hours per MVR 100, capped at 40 hours per person per year. Require the Council, MIRA, and the probation service to coordinate referrals and records.
 
-### 6.6 Resident parking permits
+**Indicative value.** In a base case of 30,000 minor offences a year, with 40 per cent of eligible first offences choosing service and 2 hours per case, the programme produces about 24,000 hours, equivalent to about 12 full-time workers. At MVR 100 per hour, that is about MVR 2.4 million of additional maintenance work, against about MVR 0.8 million of supervision cost. This is **not a net budget saving**: additional work is not a cash saving, and the programme must not replace paid employees. It is a value-for-money estimate for additional output, and the 40 per cent take-up is a capacity assumption, not a target. The 40-hour annual cap is a safeguard; it will bind only for repeat or high-value cases.
 
-![Figure 2. Parking zone concept: resident permit bays, free motorcycle bays, loading, taxi stand, corner no-parking and the vertical parking pilot are shown schematically. Zones are illustrative; the baseline survey will map actual streets and bays.](figures/fig2_parking_zones.png)
+**Additional operational safeguards.** Do not use community service to disguise cuts to the maintenance workforce. Publish hours, type of work, and completion rates. Track injuries and near-misses. Allow exemptions for health, disability, caring responsibilities, and distance. Provide transport, water, shade, and rest breaks. The work must be additional to the Council’s legal maintenance duty.
 
-**Problem.** On-street space is scarce and unpriced. A free-for-all rewards those who park first, lets a few individuals and companies hold fleets of cars on the street, and creates conflict. Most residents rent, and a single house can hold many unrelated tenants, so a permit must attach to a named resident rather than to a household or a building. Motorcycles are different: they are low-cost, essential personal mobility, occupy little space, and should not be charged like cars.
+### P3 — Abandoned and long-parked vehicle removal
 
-**Action.**
+**Why it is needed.** Abandoned and long-parked cars take up road space and make the city look neglected. They also make it harder for residents and businesses to use the space that is left. (R/A)
 
-- Restrict the resident permit to four-wheeled vehicles: cars, pickups, and vans. Motorcycles are exempt from permit charges and use free, marked motorcycle bays.
-- Tie each permit to one named resident, one vehicle registration, and one residential address. Verify residence with a Maldives national ID or, for resident expatriates, a valid residence permit, plus a tenancy agreement, utility bill, or landlord/room confirmation. The applicant must be the registered owner or keeper of the vehicle. Permits are non-tradable, non-transferable, and renewed annually.
-- Cap permits per zone at the number of marked resident bays, reserving part of the kerb for visitors, short-stay turnover, emergency access, and accessibility. Publish the cap, the waitlist, and the priority order. The cap is the binding constraint: the study counted 7,163 car slots region-wide and 2,469 in Male’, so the realistic number of resident bays is a subset of that, well below the 10,000 used in an earlier warden revenue draft. Permit revenue must be projected from the actual bay count, not from an assumed take-up.
-- Ration by resident, not by household or building: any resident may apply for one standard permit for one four-wheel vehicle registered at their address, and a second vehicle at a higher fee (for example MVR 1,500 a year); no third. In a shared rented house with many unrelated tenants, each tenant is a separate applicant.
-- Treat fleets separately: a person with more than two vehicles at one address must park the excess off-street. Landlords and businesses may not hold residential permits for tenants’ or fleet vehicles; businesses may apply only for capped commercial-zone permits at full cost.
-- Set priority: residents with no lawful off-street parking first; then residents with disability or care needs; then low-income residents; then other residents. Residents with a garage or off-street space are lowest priority or ineligible. After the garage letter is abolished, verify “no lawful off-street parking” by self-declaration with random audit and penalties for false declarations.
-- Use a bay ID and a digital permit, checked by handheld device; do not paint the resident’s registration number on the bay. Painted numbers create a published resident-to-bay mapping and a maintenance cost. In the pilot, treat the bay as a priority allocation during permit hours (for example 18:00–08:00), not a 24-hour private title, so it still turns over during the day. Do not mark motorcycle bays at all.
-- Allow visitor and carer permits, priced separately, and use shared visitor bays rather than resident-numbered bays.
-- Enforce with wardens and handheld checks; use ANPR only where plates are reliably readable. An unauthorised vehicle in a marked resident bay is fined and may be towed.
-- Phase in the highest-pressure zones first, then city-wide.
+**What it does.**
+
+- Use the existing seven-day rule.
+- Treat a car as abandoned earlier if it has flat tyres, debris or missing parts.
+- Put a public notice on the car and online.
+- Tow it to a named yard. The Council must identify the yard, lease, capacity, security and cost before towing.
+- Create a digital reporting channel with photos and location.
+- Publish the numbers regularly.
+
+**Safeguards.** Use the existing seven-day rule. Give public notice. Identify a safe yard before towing. Let owners reclaim. Publish removals. If there is no yard, start with notices only. (L/A)
+
+**Key indicators.** Cars removed; road space freed; cars reclaimed.
+
+**Cost.** Low to medium: towing, yard and digital reporting. Rough planning estimate (A), not a budget figure.
+
+### P4 — Auction of unclaimed vehicles
+
+**Why it is needed.** Destroying unclaimed cars wastes value. Destroying a car that still has value helps no one. The owner loses, and the city loses the chance to recover costs. (A/R)
+
+**What it does.**
+
+- Store a towed car for 30 days.
+- If no one claims it, auction it.
+- The owner pays towing and storage. The auction offsets the cost. Any surplus follows public finance rules.
+- Publish the numbers regularly.
+
+**Safeguards.** 30-day storage. Public list. Owner can reclaim before auction. Published procedure. Surplus under public finance rules. (L/A)
+
+**Key indicators.** Auction revenue; cars auctioned; cars reclaimed.
+
+**Cost.** Low: storage and auction. Rough planning estimate (A), not a budget figure.
+
+### P5 — Abolition of the garage letter
+
+**Why it is needed.** The garage letter is a private rent, not a parking policy. It does not stop on-street parking. It creates a fee for a piece of paper that does not prove how the car is used, and it makes registration harder for honest owners. (A)
+
+**What it does.**
+
+- Abolish the garage letter for vehicle registration.
+- Replace it with a simple, transparent registration process.
+- Publish the requirements and fees.
+- Remove any middleman role that the law does not require.
+- Use a self-declaration for permit priority, with random audits and penalties for false claims.
+- Review the change to make sure it does not create a new rent.
+
+**Safeguards.** No unregulated gap. Self-declaration with random audit and penalties. Site check if disputed. Review with the Ministry and Council. (L/A)
+
+**Key indicators.** Complaints; registration time; irregular payments.
+
+**Cost.** Low: legal review and system change. Rough planning estimate (A), not a budget figure.
+
+### P6 — Resident parking permits
+
+**Why it is needed.** On-street space is scarce and free. The first person to park wins, and a few people and companies can hold fleets of cars on the street. Most residents rent, and one house can have many unrelated tenants. (R/A)
+
+**What it does.**
+
+- Limit permits to four-wheeled vehicles. Motorcycles stay free in marked bays.
+- Tie each permit to one named resident, one vehicle and one address.
+- Check residence with a national ID or residence permit, plus a tenancy agreement, utility bill or landlord confirmation.
+- Cap permits at the number of marked resident bays. Reserve space for visitors, short stays, emergency access and accessibility.
+- Ration per resident: one standard permit, a second at a higher fee, no third.
+- Treat fleets separately. Parking must be off-street for the excess.
+- Priority: no off-street parking, disability or care needs, low-income, then other residents.
+- Use a bay ID and a digital permit. Do not paint registration numbers on bays.
+- Allow visitor and carer permits.
+- Enforce with wardens and handheld checks. Use ANPR only where plates are readable.
+- Start with the busiest zones, then go city-wide.
+
+**Safeguards.** Four-wheelers only. Motorcycles exempt. Named resident, one vehicle, one address. Non-tradable. Cap at marked bays. Priority for no off-street parking, disability, care and low-income. Discounted permits. Visitor and carer permits. Appeal route. Protect personal data. Do not paint registration numbers. (L/A)
+
+**Key indicators.** Permits by type; occupancy; waitlist; bays marked; compliance; satisfaction; revenue.
+
+**Cost.** Low: permits, markers, enforcement and digital system. Rough planning estimate (A), not a budget figure.
+
+**Supporting detail.**
 
 **Rationing schedule.**
 
@@ -473,46 +549,45 @@ Publish the protocol, mark the exempt locations, and brief wardens and police. T
 | Visitor or carer permit | Short-stay, shared bays | Nominal or free | Protect carers and visitors |
 | Motorcycle | No permit; free marked bays | Free | Treat as essential mobility |
 
-**Lead.** Male’ City Council, with the Ministry of Transport.
-
-**Timeline.** Design within 60 days; pilot in 2–3 zones within 6 months only if the regulation is in force; otherwise complete the design and regulation and pilot in the first half of the 6–24 month track.
-
-**Cost band.** Low: permits, bay ID markers, enforcement, digital system.
-
-**KPI.** Permits by type; zone occupancy; waitlist; bays marked; permit compliance; parking compliance; resident satisfaction; revenue.
-
 **Equity note.** A paid permit is regressive if it is the only way to park. The permit is a charge for on-street space, not a cap on vehicle ownership and not a tradable asset.
 
 **Equity delivery plan.**
 
 | Instrument | Eligibility | Expected take-up | Administration | Monitoring |
 |---|---|---|---|---|
-| Discounted resident permit | Individual income below MVR 15,000/month (not household income, because shared rented houses may contain unrelated tenants); disability; age 65+; single parent; valid residence permit for expatriate residents | 15–25% of permit holders | One-page form; digital or paper; community assistance; annual review | Share of discounted permits by area; complaints; waitlist; take-up |
+| Discounted resident permit | Individual income below MVR 15,000/month (not household income, because shared rented houses may contain unrelated tenants); disability; age 65+; single parent; valid residence permit for expatriate residents | 15–25% of permit holders | One-page form; digital or paper; community assistance; periodic review | Share of discounted permits by area; complaints; waitlist; take-up |
 | Free short-stay | Visitors and carers | 1–2 hours per day in selected zones | Permit or app; no fee | Usage; abuse; turnover |
 | Community service | First minor offence; hardship; health exemption | 20–40% of minor offences | MIRA and Council referral; probation supervision | Hours; completion; injuries; default rate |
-| Appeal and complaint | All residents | Not applicable | No fee; independent adjudicator | Resolution time; uphold rate; repeat complaints |
+| Appeal and complaint | All residents | Not applicable | No fee; independent appeals officer | Resolution time; uphold rate; repeat complaints |
 
 The Council should publish an annual equity report showing who receives permits, who is priced out, and what mitigation was used. If discounted-permit take-up is below 10 per cent, the eligibility rules or communication are failing and should be reviewed.
 
 ---
 
+### P7 — Published enforcement rules and a predictable schedule
 
-### 6.7 Published enforcement rules and a predictable schedule
+**Why it is needed.** The rules exist, but enforcement is haphazard. People do not know when officers will come, which spots are enforced, or whether a rule will be ignored. That makes the system feel arbitrary. (R/A)
 
-**Problem.** The rules already exist, but enforcement is haphazard. Residents do not know when officers will arrive, which locations are enforced, or whether a spot will simply be ignored. The same place is enforced one day and ignored the next. Clearways, footpaths, bus stops, school gates, and the 10-foot corner rule protect access, emergency response, and pedestrian safety. When enforcement is unpredictable, it feels arbitrary, compliance falls, and the whole parking system loses credibility.
+**What it does.**
 
-**Action.**
+- Publish a plain-language charter: the locations, rules, penalties, hours and days.
+- Publish a schedule and a coverage map by zone.
+- Enforce every listed location on the schedule. If you cannot enforce a spot, remove it from the list.
+- Mark locations with signs and road markings.
+- Tell the public through notices, text messages, app alerts, school and community briefings, local media and community channels.
+- Set up a reporting channel for a listed spot that is not enforced. Publish response times.
+- Publish regular data: notices, clearance times, complaints, schedule adherence.
+- Prepare the red tag for when the law changes. Until then, use existing notices and summons.
+- Coordinate wardens and police.
+- Publish in Dhivehi first, with English as a second version.
 
-- Publish a plain-language enforcement charter: the locations and rules that are enforced, the penalty for each, and the hours and days of enforcement.
-- Publish a monthly enforcement schedule and coverage map by zone, so residents know when wardens and police will patrol.
-- Commit to consistent enforcement: every designated location is enforced on the published schedule, and no spot is silently ignored. If a location cannot be enforced, say so and remove it from the list.
-- Mark enforced locations with clear signage and road markings.
-- Inform the public through notices, SMS or app alerts, school and community briefings, local media, and community channels.
-- Set up a reporting channel for a designated location that is not enforced, and publish response times.
-- Publish monthly data: notices by location, clearance times, complaints, and schedule adherence.
-- Prepare the red tag for introduction with the statutory amendments; until the scheme commences, use the existing notices and summons.
-- Coordinate wardens and police so that the published schedule is met.
-- Publish the charter, the survey and the awareness material in Dhivehi as well as English. In Male’, plain language means Dhivehi first, with English as a second version.
+**Safeguards.** Publish rules, penalties, locations and hours. Remove locations you cannot enforce. Match signs to the list. Do not use the red tag before the law changes. Publish data in Dhivehi and English. (L/A)
+
+**Key indicators.** Schedule adherence; awareness; clearance time; repeat offences; complaints; footpath reports; safety violations.
+
+**Cost.** Low: signs, publication, digital reporting and translation. Rough planning estimate (A), not a budget figure.
+
+**Supporting detail.**
 
 **Definitions and offence-to-tier mapping.** The charter must use the same definitions as the enforcement system:
 
@@ -530,31 +605,29 @@ The Council should publish an annual equity report showing who receives permits,
 |---|---|---|
 | Minor | Overstaying a lawful bay; non-obstructive kerb parking where no restriction applies | MVR 100 (new tier; needs amendment) |
 | Obstruction | Blocking a lane, access or emergency route; parking against a traffic sign | MVR 500 (new tier; existing higher prohibited-area penalty of MVR 1,500 applies where it is the more specific offence) |
-| Safety | Zebra crossing (MVR 1,500); pavement (MVR 750); accessible slot (MVR 2,000–3,000); school gate or prohibited area (MVR 1,500); corner rule | Preserve the existing statutory amount; the safety tier is a floor, not a cap. Repeat safety offences also attract penalty points. |
+| Safety | Zebra crossing (MVR 1,500); pavement (MVR 750); accessible slot (MVR 2,000–3,000); school gate or prohibited area (MVR 1,500); corner rule | Preserve the existing legal amount; the safety tier is a floor, not a cap. Repeat safety offences also attract penalty points. |
 
-**Lead.** Maldives Police Service and Male’ City Council.
+### P8 — App-metered fares and a published tariff
 
-**Timeline.** Publish the charter and first schedule within 30 days; publish the first coverage map within 90 days.
+**Why it is needed.** Fares are negotiated and unclear. Passengers cannot know the price before the trip, and receipts are rare. Drivers and passengers have no shared reference. (R/A)
 
-**Cost band.** Low: signage, publication, digital reporting, translation.
+**What it does.**
 
-**KPI.** Schedule adherence; public awareness of the rules in Dhivehi and English; clearance time; repeat offences at hotspots; complaints; footpath obstruction reports; safety violations.
+- Require every licensed taxi to use an approved app. No separate meter hardware.
+- The app must work offline, show the fare before the trip, and issue a receipt.
+- Publish a maximum fare: MVR 20 base plus MVR 5.50 per km. Flat MVR 150 for airport and Hulhumale’ trips.
+- Baggage: handbag free. Suitcases and boxes MVR 10 each. More than three pieces is commercial goods: MVR 50 minimum plus MVR 10 each, or use a goods vehicle.
+- Cleaning: capped at MVR 1,500. MVR 500 for vomiting or fouling, plus documented costs up to MVR 1,000 more. Photos, time and location required.
+- Treat the rate as provisional. Talk to drivers. Show the tariff in the vehicle and the app.
+- The app must log the trip, route and fare.
 
----
+**Safeguards.** Offline app. Fare shown before the trip. Receipt. Maximum fare, not a target. No trip above the cap. Limit and protect data. Confirm the data law. Metering and the refusal offence need regulations or an Act amendment. Consult drivers. (L/A)
 
+**Key indicators.** Fare compliance; trips with a receipt; overcharging complaints; app compliance.
 
-### 6.8 App-metered fares and a published tariff
+**Cost.** Medium: app integration, driver onboarding and data. Rough planning estimate (A), not a budget figure.
 
-**Problem.** Fares are negotiated and opaque. Passengers cannot know the price before the trip, receipts are rare, and drivers and passengers have no shared reference.
-
-**Action.**
-
-- Require every licensed taxi to use an approved phone app. No separate meter hardware is needed. The app must work offline, issue a receipt, and display the fare before the trip.
-- Publish a maximum tariff: **MVR 20 base plus MVR 5.50 per km**, with a **flat MVR 150** for airport and Hulhumale' trips.
-- Baggage: a handbag is free; suitcases, trunks, and box-shaped items are MVR 10 per piece. More than three pieces is treated as commercial goods and attracts a commercial rate of MVR 50 minimum plus MVR 10 per piece, or requires a goods vehicle.
-- Cleaning and fouling: the total charge is capped at MVR 1,500 — a flat MVR 500 for vomiting or fouling, plus documented cleaning or repair costs above that, up to a further MVR 1,000. The driver must log photographs, time, and location.
-- Treat the rate as provisional and finalise it after consultation with drivers. Show the tariff in the vehicle and in the app.
-- The app must log the trip, route, and fare.
+**Supporting detail.**
 
 **Rate derivation.** The per-km rate is derived from the gross fare target, not from the driver’s net income. The net income check is shown separately so the two do not get confused.
 
@@ -584,162 +657,146 @@ or, using the monthly gross target of about MVR 39,000:
 
 `per-km rate = (monthly gross target ÷ working days − base revenue per day) ÷ daily km`
 
-**What the model assumes.** The 200 km day is a mixed day: short Male’ trips plus longer cross-region trips. The flat airport and Hulhumale' fare is a separate tariff and is not used to derive the per-km rate. At MVR 5.50 per km, a metered Male’–Hulhumale’ trip would be roughly MVR 65–85; the flat MVR 150 is about twice that, reflecting the return-leg and airport-access risk. The flat fare is provisional and should be reviewed against metered distance rather than treated as a per-km result. The 3,000 km/month active-taxi standard in 6.10 is a floor, not the model’s average: the fare model assumes a full-time taxi at about 5,200 km/month (200 km × 26 days). A taxi at the floor will earn less and may need the transition support in 6.11. The standard and the fare should be reviewed together.
+**What the model assumes.** The 200 km day is a mixed day: short Male’ trips plus longer cross-region trips. The flat airport and Hulhumale' fare is a separate tariff and is not used to derive the per-km rate. At MVR 5.50 per km, a metered Male’–Hulhumale’ trip would be roughly MVR 65–85; the flat MVR 150 is about twice that, reflecting the return-leg and airport-access risk. The flat fare is provisional and should be reviewed against metered distance rather than treated as a per-km result. The 3,000 km/month active-taxi standard in P10 is a floor, not the model’s average: the fare model assumes a full-time taxi at about 5,200 km/month (200 km × 26 days). A taxi at the floor will earn less and may need the transition support in P11. The standard and the fare should be reviewed together.
 
-**Lead.** Ministry of Transport and Taxi Board.
+### P9 — App standards and an automatic dispute-resolution platform
 
-**Timeline.** Publish the tariff and consult within 3–6 months; app rollout within 6–24 months.
+**Why it is needed.** Apps are fragmented, data formats differ, and complaints are handled ad hoc. Passengers and drivers have no reliable remedy. (R/A)
 
-**Cost band.** Medium: app integration, driver onboarding, data systems.
+**What it does.**
 
-**KPI.** Fare compliance; trips with a receipt; overcharging complaints; app compliance.
+- Publish an open technical standard and data schema for taxi apps.
+- Approved apps must send trip, route, time, fare, driver, refusal and complaint data to a central platform.
+- The platform opens a case when a passenger complains, applies the published rules, and issues a verdict.
+- A human appeals officer handles appeals.
+- The GMTMO operates the platform, separate from the standard-setting unit. A final appeal goes to an appeals officer outside the GMTMO.
+- Publish anonymised outcomes and response times.
+- Limit data to what is needed. Protect it. Confirm the data law.
+- Refusing a passenger without a lawful reason is an offence. The app must log refusals.
 
+**Safeguards.** Open standard. Data minimisation. Confirm the data law. Operational separation. Human appeal. Publish anonymised outcomes. The refusal offence needs a legal basis. (L/A)
 
-### 6.9 App standards and an automatic dispute-resolution platform
+**Key indicators.** Compliant apps; disputes resolved; resolution time; appeal rate; refusal complaints.
 
-**Problem.** Apps are fragmented, data formats differ, and passenger complaints are handled ad hoc. Passengers and drivers have no reliable, consistent remedy.
+**Cost.** Medium: platform, app integration and data. Rough planning estimate (A), not a budget figure.
 
-**Action.**
+### P10 — Taxi centre accountability and fleet management
 
-- The Ministry of Transport must publish an open technical standard and data schema for taxi apps: trip, route, time, fare, driver ID, refusal, and complaint data, and the format in which each is submitted. Software developers build apps to this standard; any compliant app can be licensed.
-- Approved apps must submit the prescribed data to a central dispute-resolution platform.
-- The platform automatically opens a case when a passenger files a complaint, applies the published rules, and issues a verdict. A human adjudicator handles appeals.
-- Assign operation of the platform to the Greater Male’ Transport and Mobility Office (GMTMO), operationally separate from the standard-setting unit. The GMTMO sits under the same Ministry, so this is not structural independence: the Ministry sets the standard, the GMTMO operates the platform, and a final appeal goes to an adjudicator outside the GMTMO.
-- Publish anonymised outcomes and response times. Limit data to what is necessary and protect it. The applicable data protection law must be confirmed before the platform, ANPR, body cameras, national-ID-linked permits or trip logging go live; if no comprehensive framework applies, each scheme needs its own legal basis and a privacy impact assessment.
-- Refusing a passenger without a lawful reason is an offence. The app must log refusals, and the platform must handle refusal complaints.
+**Why it is needed.** Most centres collect a monthly fee but provide no radio, dispatch or fleet management. Drivers pay for nothing, and no one is responsible for the fleet. (R/A)
 
-**Lead.** Ministry of Transport (standard); GMTMO (platform and adjudication).
+**What it does.**
 
-**Timeline.** Standard and rules within 3–6 months; platform within 6–24 months.
+- A centre may charge only for a defined service: dispatch, driver support, inspection, insurance administration or record-keeping.
+- A centre that does not dispatch cannot charge a dispatch fee. It must provide another service, integrate with an approved app, or dissolve.
+- Centres must keep a fleet and driver register, an active-driver list, roadworthiness and insurance records, and report them.
+- Centres must monitor the active-taxi standard: at least 3,000 km a month, reported by odometer or app. New taxis, cars under repair and hardship cases can get a defined exemption.
+- Publish each centre’s service standards, fees and performance. Repeated failure is a licence condition and can lose the licence.
+- Create ranks at ferry terminals, hospitals, schools, the market, public offices and tourist areas. Use first-in-first-out queues, signs and waiting limits. Enforce against private cars.
+- Licensed taxis get the minor-parking exemption only in ordinary kerb space and at marked stands. Not in resident bays during permit hours, at safety or access locations, or on a clearway during its hours. Safety stays enforceable. Review the exemption periodically.
 
-**Cost band.** Medium: platform, app integration, data systems.
+**Safeguards.** Charge only for a real service. Keep records. Hardship exemptions. Licence condition for failure. The parking exemption is limited. Safety stays enforceable. (L/A)
 
-**KPI.** Compliant apps; disputes resolved; resolution time; appeal rate; refusal complaints.
+**Key indicators.** Centres with a real service; active taxis; register completeness; rank compliance; fee complaints.
 
+**Cost.** Low to medium: registers, administration, ranks and enforcement. Rough planning estimate (A), not a budget figure.
 
-### 6.10 Taxi centre accountability and fleet management
+### P11 — A licensed-taxi compact: benefits and duties
 
-**Problem.** Most centres collect a monthly fee but provide no radio, dispatch, or fleet management. Drivers pay for a service they do not receive, and no one is responsible for the fleet.
+**Why it is needed.** The system treats a full-time taxi and a private car doing occasional app trips the same. Taxis provide a public service but get few benefits and little responsibility. That weakens service and makes it hard to keep professional drivers. (R/A)
 
-**Action.**
+**What it does.**
 
-- A centre may charge a fee only for a defined service: radio or app dispatch, driver support, vehicle inspection, insurance administration, or record-keeping.
-- A centre that does not dispatch may not charge a dispatch fee. It must provide another defined service, integrate with an approved app, or dissolve.
-- Centres must maintain a fleet and driver register, an active-driver list, roadworthiness and insurance records, and report them to the regulator.
-- Centres must monitor the active-taxi standard: a minimum of 3,000 km per month, reported through the odometer or app. New taxis, vehicles under repair, and other hardship cases may be exempted for a defined period.
-- Publish each centre’s service standards, fees, and performance. Failure to deliver is a licence condition and, if repeated, a ground for losing the licence.
-- The city should create ranks at the Male’ ferry terminal, Hulhumale’ ferry terminal, Villimale’ ferry terminal, Indira Gandhi Memorial Hospital, ADK Hospital, schools, the Male’ market, public offices, and tourist areas. Use first-in-first-out queues, clear signage, waiting limits, and enforcement against private vehicles using taxi ranks.
-- Licensed taxis are exempt from minor parking notices only in ordinary kerb space and at marked taxi stands, with a visible permit. They are not exempt in resident permit bays during permit hours, at safety or access locations, or on a clearway during its published hours. Safety violations remain fully enforceable. Review the exemption after six months to prevent abuse.
+- Offer licensed taxis dedicated ranks and priority pickup.
+- Exempt them from minor parking notices in ordinary kerb space and marked stands, with limits.
+- Reduce the annual licence or registration fee, or provide a transition fund.
+- Help with low-cost finance, insurance, roadworthiness testing and EV charging.
+- Provide driver welfare: health insurance, injury cover, pension, rest areas, toilets and training.
+- Give a public badge and app listing.
+- Provide transition support while the fare cap beds in.
+- In return, require availability, dispatch trips, service to all areas, no unlawful refusal, app and fare-cap compliance, roadworthiness, insurance, a valid licence, training, data sharing, receipts and centre standards.
 
-**Lead.** Ministry of Transport, Taxi Board, Male’ City Council, and GMTMO.
+**Safeguards.** Benefits only for licensed taxis. Duties are part of the deal. Repeated failure loses the licence and benefits. Private cars do not get ranks, perks, subsidies or priority. Name the funding and budget line before launch. If not funded, phase the benefits. (L/A)
 
-**Timeline.** Service rules within 3–6 months; centre reform and licensing within 6–24 months.
+**Key indicators.** Licensed taxis; driver retention; coverage; refusal complaints; welfare enrolment; compliance.
 
-**Cost band.** Low–Medium: registers, administration, ranks, enforcement.
+**Cost.** High if welfare and transition support are included. Medium if only ranks and fee relief are funded first. Rough planning estimate (A), not a budget figure.
 
-**KPI.** Centres delivering a defined service; active taxis; register completeness; rank compliance; fee complaints.
+**Supporting detail.**
 
----
+All figures in this section are indicative planning assumptions (A), not budget figures.
 
-
-### 6.11 A licensed-taxi compact: benefits and duties
-
-**Problem.** The system treats a full-time taxi and a private car used for occasional app trips alike. Taxis provide a public service — availability, coverage of unprofitable trips, airport and ferry service, night service — but receive few benefits and carry little extra responsibility. This weakens service and makes it hard to retain professional drivers.
-
-**Benefits for licensed taxis and drivers.**
-
-- Dedicated ranks and priority pickup at ferry terminals, the airport, hospitals, schools, markets, and public offices.
-- Exemption from minor parking notices in ordinary kerb space and at marked taxi stands, as limited in 6.10.
-- A reduced annual licence or registration fee, or a taxi transition fund.
-- Access to low-cost vehicle finance, insurance, and roadworthiness testing, with priority for electric-vehicle charging where available.
-- Driver welfare: health insurance, injury cover, pension enrolment, rest areas, toilets, and training.
-- A public licensed-taxi badge and app listing.
-- Transition support while the fare cap beds in, with a review if driver income falls.
-
-**Cost and funding.** The compact is not free. Using the study’s figure of about 2,000 taxis and ferries as an upper bound, indicative costs are: fee relief MVR 0.5–1.5 million a year; ranks and administration MVR 1–2 million a year; and welfare cover (health, injury and pension) at MVR 4,000–8,000 per driver a year, or MVR 8–16 million a year if applied to all drivers. A transition or low-cost finance fund would be a further MVR 5–10 million, contingent on the fare review. The full package is therefore High, not Low–Medium. It should be phased: ranks and fee relief in year 1; welfare cover in year 2 only if funded; transition support only after the first fare review. Funding sources should be named before launch: the Ministry of Transport budget, taxi licence fees, the Public Sector Investment Programme, SDFC for low-cost finance, the Maldives Pension Administration Office for pension enrolment, and a state-backed or group insurance scheme for health and injury cover. If those are not confirmed, the benefits should be phased rather than promised.
-
-**Responsibilities of licensed taxis and drivers.**
-
-- Meet the active-taxi standard and defined availability, including nights and weekends.
-- Accept dispatch trips and serve all areas, including short and unprofitable trips.
-- No refusal without a lawful reason; no off-app or off-meter trips; no fare above the cap.
-- Keep the vehicle roadworthy, insured, clean, and inspected.
-- Hold a valid licence, pass a background check, complete training, and follow the code of conduct.
-- Share trip, route, fare, refusal, and complaint data and issue receipts.
-- Meet the centre’s service standards. Repeated failure loses the taxi licence and the associated benefits.
+**Cost and funding.** The compact is not free. Using the study’s figure of about 2,000 taxis and ferries as an upper bound, indicative costs are: fee relief MVR 0.5–1.5 million a year; ranks and administration MVR 1–2 million a year; and welfare cover (health, injury and pension) at MVR 4,000–8,000 per driver a year, or MVR 8–16 million a year if applied to all drivers. A transition or low-cost finance fund would be a further MVR 5–10 million, contingent on the fare review. The full package is therefore High, not Low–Medium. It should be phased: ranks and fee relief first; welfare cover later only if funded; transition support only after the first fare review. Funding sources should be named before launch: the Ministry of Transport budget, taxi licence fees, the Public Sector Investment Programme, the Small and Medium Enterprise (SME) Development Finance Corporation (SDFC) for low-cost finance, the Maldives Pension Administration Office for pension enrolment, and a state-backed or group insurance scheme for health and injury cover. If those are not confirmed, the benefits should be phased rather than promised.
 
 **Private-vehicle side business.** A driver using a private car for occasional app trips may use the app but is not a licensed taxi. They do not get ranks, parking perks, subsidies, or priority, and must not display a taxi badge or use taxi ranks. They remain subject to the same fare cap, dispute rules, and private-vehicle rules.
 
-**Lead.** Ministry of Transport, Taxi Board, GMTMO, and Male’ City Council.
+### P12 — Cycle taxis
 
-**Timeline.** Compact and benefit schedule within 6 months; implementation with app licensing over 6–24 months.
+**Why it is needed.** Cycle taxis are growing. They are cheap and useful, but many are uninsured and unidentified. Passengers cannot tell who is driving or how to complain. (R/A)
 
-**Cost band.** High if welfare and transition support are included; Medium if only ranks and fee relief are funded in year 1. See “Cost and funding” above.
+**What it does.**
 
-**KPI.** Licensed taxis; driver retention; coverage of unprofitable trips; refusal complaints; welfare enrolment; compliance.
+- Build on the existing taxi-centre app registration. Add a numbered plate and a photo badge linked to the national ID.
+- Only Maldivian citizens may hold a cycle-taxi licence. Check this against the Immigration Act and labour law. Enforce it with licence checks, spot checks and penalties.
+- At night, require lights and a high-visibility cap, vest or reflective band.
+- Require working brakes, lights, reflectors, a bell, a stable frame, a passenger limit, third-party insurance and a yearly safety check.
+- Designate marked waiting spots. Do not block lanes, footpaths, crossings, bus stops, taxi ranks or emergency access.
+- Publish a simple fare band and a complaint channel. Give a receipt on request. Publish outcomes.
+- Require a short road-safety and customer-service course.
+- Publish the number of licensed cycle taxis, citizen drivers, safety checks, accidents and complaints.
 
+**Safeguards.** Registration tied to the existing system. Photo badge and plate. Check the citizenship rule against the Constitution, Immigration Act and labour law. Safety check and insurance. No blocking. Publish fares and complaints. (L/A)
 
-### 6.12 Cycle taxis
+**Key indicators.** Licensed cycle taxis; citizen drivers; safety checks; waiting-spot compliance; accidents; complaints; footpath obstruction.
 
-**Problem.** Cycle taxis — pedal and pedal-assist rickshaws — are growing quickly in Male’. They offer cheap last-mile transport and income, but many are uninsured and unidentified. Passengers and other road users cannot tell who is operating a vehicle or how to complain. Many riders are already registered with taxi-centre apps, so the system should build on that registration rather than add a new burden. Some operators are expatriates, which this policy will not allow.
+**Cost.** Low: registration, badges, safety checks and enforcement. Rough planning estimate (A), not a budget figure.
 
-**Action.**
-
-- **Registration and licence.** Build on the existing taxi-centre app registration. Add a numbered licence plate for the vehicle and a visible photo ID badge for the driver, linked to the driver’s national ID.
-- **Nationality rule.** Only Maldivian citizens may hold a cycle-taxi operator licence. Confirm the rule against the Immigration Act and labour law, and enforce it through licence checks, spot checks, and penalties for operating or employing an unlicensed expatriate driver.
-- **Identification.** Use the existing app or centre registration, the numbered plate, and the photo ID badge. During the day, those are sufficient; a full uniform is not required because most riders do this as a side job. At night, riders must use working lights and wear a high-visibility cap, vest, or reflective band. A light without a reflective identifier is not enough on unlit streets.
-- **Safety check.** Require working brakes, lights, reflectors, a bell, and a stable frame; a maximum passenger capacity; and third-party insurance. Re-check annually.
-- **Pickup and waiting spots.** Designate marked on-road cycle-taxi stands where riders can wait for passengers, with waiting limits, phased in over 6–12 months. Cycle taxis must not block traffic lanes, footpaths, crossings, bus stops, taxi ranks, or emergency access.
-- **Operating rules.** Prohibit blocking footpaths, crossings, bus stops, taxi ranks, and emergency access; require lights and a reflective identifier at night; publish a code of conduct.
-- **Fares and complaints.** Publish a simple fare band and a complaint channel; issue a receipt on request; publish complaint outcomes.
-- **Training.** Require a short road-safety and customer-service course before licensing.
-- **Data.** Publish the number of licensed cycle taxis and citizen drivers, safety-check compliance, accidents, and complaints.
-
-**Lead.** Male’ City Council, Ministry of Transport, Maldives Police Service, and immigration authorities.
-
-**Timeline.** Registration and licensing within 3–6 months; safety checks and pickup spots within 6–12 months.
-
-**Cost band.** Low: registration, badges, safety checks, enforcement.
-
-**KPI.** Licensed cycle taxis; licensed citizen drivers; safety-check compliance; pickup-spot compliance; accidents; complaints; footpath obstruction.
+**Supporting detail.**
 
 **Note.** The nationality restriction is a policy proposal. The Ministry should confirm it is consistent with the Constitution, the Immigration Act, and labour law before it is enforced.
 
+### P13a — Supporting motorcycle measures
 
-### 6.13 Motorcycle parking: supporting measures and the vertical pilot
+**Why it is needed.** Motorcycles are about 87 per cent of the fleet. The city has too little space, so footpaths, corners and carriageway edges become free parking. The problem is where bikes park, not how many exist. (R)
 
+**What it does.**
 
-#### 6.13.1 Supporting motorcycle measures
+- Remove abandoned motorcycles using the same seven-day, storage and auction process.
+- Reallocate free motorcycle bays to places with footpath and corner parking. Use road space or redundant car bays. Do not expand surface parking.
+- Expand off-street compounds only where they replace on-street bays.
+- Ban motorcycle parking on roads too narrow for one car and one motorcycle to pass. Phase the ban with replacement bays. Until then, enforce only obstruction of emergency access.
+- No cap on ownership. No net new surface car parking.
 
-**Problem.** Motorcycles are about 87 per cent of the fleet. The city has too little space to store them, so footpaths, corners, and carriageway edges become free parking. The binding constraint is not who owns a motorcycle but where it is parked. Vertical parking is the main supply response; the measures below support it and manage the kerb until it is built.
+**Safeguards.** Phase the ban with replacement bays. Use the same abandoned-vehicle process. Reallocate, do not expand. No ownership cap. No net new surface parking. (L/A)
 
-**Action.**
+**Key indicators.** Abandoned bikes removed; bays created; compliance; footpath obstruction; off-street use.
 
-- Remove abandoned motorcycles using the same seven-day limit, storage, and auction process as other vehicles.
-- Reallocate free dedicated motorcycle bays in areas where footpath and corner parking are common, using carriageway space or redundant car bays. This is reallocation, not a net expansion of surface parking.
-- Expand off-street and shared parking compounds only where they replace on-street bays; do not count them as new surface car parking.
-- Prohibit motorcycle parking on roads whose clear width is only enough for one car and one motorcycle to pass, as set out in 6.15. Phase the ban with replacement bays: enforce it only after a designated free bay is available within a reasonable walking distance, and until then enforce only obstruction of emergency access.
-- No cap on motorcycle ownership, and no net new surface car parking. The aim is to move parking off the footpath and carriageway into safe, free or affordable storage, not to ration ownership.
+**Cost.** Low to medium: bays, signs and enforcement. Rough planning estimate (A), not a budget figure.
 
-**Lead.** Male’ City Council and Maldives Police Service.
+### P13b — Vertical motorcycle parking pilot
 
-**Timeline.** Abandoned bike removal in 0–3 months; dedicated bays in 3–6 months; off-street expansion in 6–24 months.
+**Why it is needed.** Surface space is limited, and parking pressure is worst near markets, ferry terminals, schools, hospitals and workplaces. An earlier vertical parking plan was stopped after it became political. The technology did not fail; it was launched as a flagship before a costed, transparent pilot. (A/R)
 
-**Cost band.** Low–Medium: bays, signage, enforcement.
+**What it does.**
 
-**KPI.** Abandoned bikes removed; dedicated bays created; parking compliance; footpath obstruction reduced; off-street utilisation.
+- Start a small technical pilot, not a political flagship. Two sites, 300-600 spaces.
+- Publish the site survey, business case, tender and long-term operating contract before launch.
+- Use independent or cross-party oversight and an independent audit.
+- Retire legal marked surface bays only after the system works reliably for a sustained period and use is at least 60 per cent.
+- Keep surface bays during commissioning, so downtime does not reduce supply.
+- Retire at least one marked surface bay for each machine space. Retire more if density allows.
+- Do not retire free motorcycle bays until an equivalent free or discounted space is available. No net loss of free motorcycle parking.
+- No cap on motorcycle ownership. No net new surface car parking.
+- Set the fee policy before the pilot. Free at the point of use during the pilot, as public infrastructure. After the pilot, a fee only if a free or discounted resident option remains and an independent review says no rider is priced out.
 
+**Safeguards.** Feasibility gates. Two sites. Published business case and tender. Independent review. 60 per cent use and sustained reliability before retiring bays. No net loss of free motorcycle parking. No ownership cap. Stop if a gate fails. (A/L)
 
-#### 6.13.2 Vertical motorcycle parking pilot
+**Key indicators.** Spaces built; use; downtime; cost per space; O&M as share of capital; surface bays retired; net parking loss; complaints; affordability.
 
-**Problem.** Surface space is limited and parking pressure is acute near markets, ferry terminals, schools, hospitals, and workplaces. An earlier vertical mechanical parking proposal was stopped after it became politicised. The technology did not fail; the project was launched as a flagship before it had a costed, transparent pilot. This document recommends revisiting the idea, but on a different basis: **a small, feasibility-gated pilot, not a city-wide target.**
+**Cost.** High for the pilot and the ceiling, with wide uncertainty. Rough planning estimate (A), not a budget figure.
 
-**Action.**
+**Supporting detail.**
 
-1. **Relaunch vertical parking as a technical pilot, not a political flagship.** Start with two sites and 300–600 spaces in the first 12–18 months. Publish the site survey, business case, tender, and five-year operating contract before launch. Put the programme under the GMTMO with cross-party oversight and an independent audit.
-2. **Adopt a 1:1 net surface-bay retirement rule with a transition buffer.** Retire only **legal marked surface bays**, not informal footpath or corner positions. Retire them only after the mechanical system has operated reliably for at least three months and utilisation is at least 60 per cent. During commissioning, keep the surface bays so that downtime does not reduce parking supply. After that, retire at least one marked surface bay for each mechanised space, and retire more where the density gain allows. Do not retire free designated motorcycle bays until an equivalent free or discounted space is available; the rule must not produce a net loss of free motorcycle parking. If the system is unreliable, do not retire bays.
-3. **No cap on motorcycle ownership**, and no net new surface car parking either. Vertical parking is about where motorcycles park, not who may own one.
-4. **Set the fee policy before the pilot.** The pilot is free at the point of use for its first 12 months, funded as public infrastructure, because it replaces free kerb space. After the pilot, a fee may be introduced only if a free or discounted resident option remains and the independent review confirms that no rider is priced out of the mode. A paid vertical facility alongside free on-street bays would otherwise convert a protected low-income mode into paid parking.
+All figures in this section are indicative planning ranges (A), not budget figures.
 
 **What the market offers.** The largest standard two-wheeler unit found is a 96-bike rotary system (Parklayer SM12B), with 2.1 m x 0.75 m and 200 kg per bike. Smaller group stackers hold 6 bikes (3 above, 3 below). Equipment prices range from about USD 4,800–5,000 for a vertical stacker set to an estimated USD 25,000–70,000 for a 64–96 bike rotary unit.
 
@@ -749,10 +806,10 @@ or, using the monthly gross target of about MVR 39,000:
 
 | Stage | Planning ceiling | Near-term realistic range | What must be true |
 |---|---:|---:|---|
-| Pilot (12–18 months) | 1,140 | 300–600 | Two viable sites, power, access, demand, financing |
-| Phase 2 (18–36 months) | 4,440 | 1,500–3,000 | Pilot meets utilisation, reliability, and O&M tests |
-| Male’ ceiling (5–7 years) | 8,880 | 4,000–8,900 | Site survey, land, financing, public acceptance |
-| Greater Male’ ceiling (5–7 years) | 13,620 | 6,000–13,600 | Regional sites and Hulhumale’ demand |
+| First pilot | 1,140 | 300–600 | Two viable sites, power, access, demand, financing |
+| Expansion | 4,440 | 1,500–3,000 | Pilot meets use, reliability, and O&M tests |
+| Male’ ceiling | 8,880 | 4,000–8,900 | Site survey, land, financing, public acceptance |
+| Greater Male’ ceiling | 13,620 | 6,000–13,600 | Regional sites and Hulhumale’ demand |
 
 The Male’ ceiling is about **8,900 spaces** and the Greater Male’ ceiling about **13,600 spaces**, but these are ceilings under favourable assumptions, not forecasts. The near-term realistic range is the number to use for budgeting and public communication. A site survey will reduce the figures further.
 
@@ -761,7 +818,7 @@ The Male’ ceiling is about **8,900 spaces** and the Greater Male’ ceiling ab
 - A site survey identifies at least two viable plots with safe access, power, drainage, and flood resilience.
 - Three competitive quotations fall within the approved budget.
 - A demand test shows at least 60 per cent willingness to use the facility under the pilot’s free or proposed-fee terms.
-- A five-year O&M contract covers spare parts, local technician training, and performance penalties.
+- A multi-year operations and maintenance (O&M) contract covers spare parts, local technician training, and performance penalties.
 - Capital and operating financing are confirmed.
 - The Council and GMTMO approve the business case and the 1:1 transition plan.
 
@@ -772,551 +829,320 @@ If any of these fails, do not proceed. The default is a smaller pilot or no pilo
 | Gate | Test | If it fails |
 |---|---|---|
 | Gate 0: site and business case | Two viable sites; cost within budget; demand test ≥60% | Stop or redesign |
-| Gate 1: procurement and finance | Three quotes; O&M contract; financing confirmed | Delay or scale down |
-| Gate 2: pilot performance | Three months stable operation; downtime ≤5%; utilisation ≥60%; no net parking loss | Pause; fix or decommission |
+| Gate 1: buying process and finance | Three quotes; O&M contract; financing confirmed | Delay or scale down |
+| Gate 2: pilot performance | Sustained stable operation; downtime ≤5%; use ≥60%; no net parking loss | Pause; fix or decommission |
 | Gate 3: independent review | Cost per space, O&M, complaints, road space freed | Do not scale |
 
-If utilisation is below 40 per cent after six months, or O&M exceeds 12 per cent of capital, pause and redesign. Do not scale a failing pilot.
+If use is below 40 per cent after a trial period, or O&M exceeds 12 per cent of capital, pause and redesign. Do not scale a failing pilot.
 
 **Site constraints.** Male’ sites are exposed to salt corrosion, flooding, power interruptions, and difficult foundations. They may also have limited access for construction and fire vehicles. These conditions raise cost and maintenance requirements. They should be assessed in the site survey, not assumed away.
 
-**Cost.** A 300–600 space pilot is about **MVR 5–23 million in capital**, with **MVR 0.4–2.8 million a year in O&M** at the range above. At the Male’ ceiling, capital would be **MVR 137–342 million** and O&M **MVR 11–41 million a year**. That is a wide range because site conditions, marine protection, and financing drive cost. It should not be budgeted until quotes are received. A pilot should not be approved on the assumption that the ceiling is affordable.
+**Cost detail.** A 300–600 space pilot is about **MVR 5–23 million in capital**, with **MVR 0.4–2.8 million a year in O&M** at the range above. At the Male’ ceiling, capital would be **MVR 137–342 million** and O&M **MVR 11–41 million a year**. That is a wide range because site conditions, marine protection, and financing drive cost. It should not be budgeted until quotes are received. A pilot should not be approved on the assumption that the ceiling is affordable.
 
 Vertical parking is not an ownership policy. This document does not cap the number of motorcycles a person may own. The IUM study’s proposed reduction of 26,782 motorcycles is context, not a target adopted here. Vertical parking moves parked motorcycles off the street and gives current and future riders a safe place to park. Safety, emissions, and roadworthiness standards apply equally to all vehicles; they are not a quota that protects existing owners.
 
-**Political risk management.** Publish the business case, the gates, and the stop/go criteria. Start small. Use existing Council land. Do not name political champions. Give residents a visible benefit, such as a cleared footpath and a guaranteed motorcycle space. Report quarterly on spaces built, utilisation, downtime, surface bays retired, cost per space, and complaints.
-
-**Lead.** Male’ City Council and GMTMO, with the Ministry of Transport and Maldives Police Service.
-
-**Timeline.** Site survey and business case in 0–6 months; pilot procurement in 6–12 months; first 300–600 spaces in 12–18 months; independent review at 18–24 months; scale-up only after the review.
-
-**Cost band.** High for the pilot and for the ceiling, with wide uncertainty.
-
-**KPI.** Mechanised spaces built; utilisation; downtime; cost per space; O&M as a share of capital; surface bays retired; net parking loss; complaints; fare affordability.
+**Political risk management.** Publish the business case, the gates, and the stop/go criteria. Start small. Use existing Council land. Do not name political champions. Give residents a visible benefit, such as a cleared footpath and a guaranteed motorcycle space. Report regularly on spaces built, use, downtime, surface bays retired, cost per space, and complaints.
 
 **Reference.** The full research, specifications, cost model, and budget check are in the companion technical memo on motorcycle parking and enforcement, available separately.
 
 ---
 
+### P14 — Heavy vehicle and loading windows
 
-### 6.14 Heavy vehicle and loading windows
+**Why it is needed.** Heavy vehicles and loading make congestion worse at school time, the morning rush and the evening. The aim is not to ban goods, but to move them out of the peak. (R/A)
 
-**Problem.** Heavy vehicles and loading activity worsen congestion at school times, the morning rush, and the evening.
+**What it does.**
 
-**Action.** Restrict heavy vehicles during:
+- Restrict heavy vehicles 15 minutes before and after each school gate opening and closing, using each school’s published times.
+- Restrict 08:30-09:30, 17:30-18:00 and 21:00-22:00.
+- Exempt emergency vehicles, medical supplies, waste collection and fuel tankers.
+- Allow loading only outside restricted times. Publish a per-term timetable that follows school gate times. As a guide, loading is allowed 09:30-11:30, 13:00-17:30 and 18:00-21:00.
+- Test and drop the 21:00-22:00 window if it displaces freight without a measurable safety or access benefit.
+- Designate loading zones. Publish the schedule. Talk to businesses before enforcement.
 
-- 15 minutes before and after each school session’s gate opening and closing (drop-off and pickup), using the times published by each school rather than fixed clock times;
-- 08:30–09:30 (morning office rush);
-- 17:30–18:00 (office pickup);
-- 21:00–22:00 (evening pedestrian and commercial peak).
+**Safeguards.** Exempt emergency, medical, waste and fuel. Use school gate times, not fixed clocks. Test the evening window. Designate loading zones. Talk to businesses first. (L/A)
 
-Exempt:
+**Key indicators.** Heavy-vehicle compliance; loading violations; pedestrian delay; travel-time reliability.
 
-- emergency vehicles;
-- medical supplies;
-- waste collection;
-- fuel tankers.
+**Cost.** Low: signs, enforcement and business engagement. Rough planning estimate (A), not a budget figure.
 
-Allow loading only outside restricted times. Because school-session windows vary, the Council should publish a **per-term** loading timetable that follows each school’s gate times, not a new daily timetable. As a guide, loading is otherwise allowed 09:30–11:30, 13:00–17:30, and 18:00–21:00.
-
-The 21:00–22:00 window is proposed to protect evening pedestrian and commercial activity in the centre. It should be tested in the pilot and dropped if it displaces freight without a measurable safety or access benefit; the evidence for it is thinner than for the school and office peaks.
-
-Designate loading zones, publish the schedule, and engage businesses before enforcement.
-
-**Lead.** Ministry of Transport, Maldives Police Service, and Male’ City Council.
-
-**Timeline.** Publish schedule within 60 days; enforce within 90 days.
-
-**Cost band.** Low: signage, enforcement, business engagement.
-
-**KPI.** Heavy vehicle compliance; loading violations; pedestrian delay; travel-time reliability.
+**Supporting detail.**
 
 **Note.** The earlier loading rules produced positive results. This document reinstates a clear schedule and adds predictable heavy-vehicle windows.
 
 ---
 
+### P15 — Road width and emergency access standard
 
-### 6.15 Road width and emergency access standard
+**Why it is needed.** Many roads are too narrow for cars, cycling and walking. Ambulances and fire vehicles struggle to reach people, and disabled and older people are especially affected. (R/A)
 
-**Problem.** Many roads are too narrow for safe vehicle traffic, cycling, and walking. Narrow roads also make it difficult for ambulances, fire vehicles, and care services to reach residents, and they make access harder for sick, elderly, and disabled people. This is a safety and accessibility problem, separate from pedestrianization.
+**What it does.**
 
-**Action.** Adopt a road classification and design standard:
+- Adopt a road standard: one-way road at least 3.5 m clear; two-way road at least 6.5 m clear; footpath at least 1.5 m on all vehicle roads; emergency access on all vehicle roads.
+- On roads only wide enough for one car and one motorcycle, ban motorcycle parking on both sides. Keep the space for movement and emergency access.
+- Where widening is impossible, manage parking, loading and traffic so emergency and care vehicles can still reach residents.
+- Audit the network first. Publish the list of deficient roads. Upgrade where possible.
+- Do not automatically make a road pedestrian-only because it fails the width standard. That is a separate decision.
 
-- one-way vehicle road: minimum 3.5 m clear width, including a cycle lane where feasible;
-- two-way vehicle road: minimum 6.5 m clear width, including a cycle lane where feasible;
-- footpath: minimum 1.5 m on all vehicle roads;
-- emergency access: maintained on all vehicle roads;
-- roads whose clear width is only enough for one car and one motorcycle to pass: no motorcycle parking on either side; the space is reserved for movement and emergency access;
-- where widening is not possible: manage parking, loading, and traffic so that emergency and care vehicles can still reach residents.
+**Safeguards.** Audit first. Publish the list. Do not auto-pedestrianize. Consult before one-way or restricted access. Keep emergency access. Manage parking where widening is impossible. (L/A)
 
-Audit the network first and publish the list of deficient roads. Upgrade where possible. Do not automatically convert a road to pedestrian-only because it fails the width standard; that is a separate decision under 6.16.
+**Key indicators.** Kilometres upgraded; emergency response times; footpath width; accessibility audits.
 
-Expect the audit to show that many two-way roads fail the 6.5 m standard. The consequence is not widening everywhere; it is a one-way or restricted-access programme, with consultation before each change. Publish that consequence together with the audit rather than hiding it inside a design standard. Where a road cannot be widened or made one-way, manage parking, loading and access so that emergency and care vehicles can still reach residents.
+**Cost.** High: road works, footpaths, drainage and lighting. Rough planning estimate (A), not a budget figure.
 
-**Lead.** Ministry of Transport and Male’ City Council.
+### P16 — Pedestrian streets
 
-**Timeline.** Audit within 6 months; first upgrades within 18–24 months; full rollout over five years.
+**Why it is needed.** Some streets can be safer and busier without cars. But pedestrianization can displace traffic, hurt access for people who cannot walk far, and hurt businesses if imposed without consultation. (R/A)
 
-**Cost band.** High: road works, footpaths, drainage, lighting.
+**What it does.**
 
-**KPI.** Kilometres upgraded; emergency response times; footpath width compliance; accessibility audits.
+- Pick streets near schools and hospitals first for trials.
+- Convert to pedestrian-only after a trial and consultation.
+- Keep emergency access at all times. Allow waste, delivery and disability access at set times.
+- Use bollards, signs, planting, seating, shade and rest points.
+- Keep accessible routes and disability access.
+- Monitor rents, business turnover, traffic displacement and complaints.
+- Do not promise property-value gains.
 
+**Safeguards.** Trial first. Consult before conversion. Keep emergency access. Allow waste, delivery and disability access. Keep accessible routes. Monitor rents and business. Do not promise property gains. (L/A)
 
-### 6.16 Pedestrian streets
+**Key indicators.** Pedestrian streets; crashes; business turnover; rent and displacement; accessibility complaints.
 
-**Problem.** Selected streets can be safer, more vibrant, and more economically productive without cars, but pedestrianization can also displace traffic, reduce access for people who cannot walk far, and hurt businesses if it is imposed without consultation.
+**Cost.** High: road works, footpaths, drainage, lighting and landscaping. Rough planning estimate (A), not a budget figure.
 
-**Action.**
+### P17 — State fleet right-sizing
 
-- Select streets for trials near schools and hospitals first.
-- Convert to pedestrian-only use after a trial and consultation.
-- Allow emergency access at all times; allow waste, delivery, and disability access at set times.
-- Use bollards, signage, planting, seating, shade, and rest points.
-- Retain accessible routes and disability access.
-- Monitor rents, business turnover, traffic displacement, and complaints.
-- Do not promise property-value gains; the evidence is mixed.
+**Why it is needed.** Ministries and departments give dedicated cars to senior officials, even when those officials have their own cars. The fleet is too big, and it adds to traffic and weakens public trust. (A)
 
-**Lead.** Ministry of Transport and Male’ City Council.
+**What it does.**
 
-**Timeline.** First trials within 18–24 months; full rollout over five years.
+- Make each ministry and department justify each vehicle. Default: no dedicated car.
+- Pool the rest, except emergency and security vehicles.
+- Use a central booking system and track use.
+- Audit and publish the number of vehicles, drivers, fuel and costs.
+- Cut to the smallest number needed. The 20 per cent is a floor, not a target.
+- Auction or reallocate surplus vehicles.
+- Publish regular fleet and use data.
 
-**Cost band.** High: road works, footpaths, drainage, lighting, landscaping.
+**Safeguards.** Justify each vehicle. Keep emergency and security vehicles. Pool the rest. Audit and publish. 20 per cent is a floor. Auction or reallocate. (A/L)
 
-**KPI.** Number of pedestrian streets; pedestrian crashes; business turnover; rent and displacement indicators; accessibility complaints.
+**Key indicators.** Fleet size; use rate; savings; vehicles removed.
 
----
+**Cost.** Low: audit and booking system. Should save money. Rough planning estimate (A), not a budget figure.
 
-
-### 6.17 State fleet right-sizing
-
-**Problem.** Ministries and departments provide dedicated cars to senior officials, even when those officials have personal vehicles. The fleet is over-provisioned. The IUM study does not set a fleet-reduction figure; the 20 per cent is this document’s planning proposal, not a study finding. This document proposes it as a starting floor, not a target: even that leaves much of the problem in place. This adds to congestion and sends the wrong signal. The measure is a right-sizing exercise, not an attack on officials or a dismantling of necessary services.
-
-**Action.**
-
-- Require every ministry and department to justify each vehicle against a minimum operational need. The default is no dedicated car.
-- Pool the remaining vehicles, except emergency and security vehicles.
-- Introduce a central booking system with utilisation tracking.
-- Audit the fleet and publish the number of vehicles, drivers, fuel use, and costs.
-- Cut the fleet to the smallest necessary number for each institution. This document proposes 20 per cent as a floor, not a target.
-- Auction surplus vehicles or reallocate them to essential services.
-- Publish quarterly fleet and utilisation data.
-
-**Lead.** Ministry of Finance and the Cabinet Office, with the GMTMO and Male’ City Council.
-
-**Timeline.** Audit within 6 months; cut to the minimum necessary fleet within 24 months, with this document’s proposed 20 per cent as the floor.
-
-**Cost band.** Low: audit, booking system. The reform should produce savings.
-
-**KPI.** Fleet size; utilisation rate; cost savings; vehicles removed.
+**Supporting detail.**
 
 **Political note.** This is a political decision. This document frames it as a public-interest reform, not an attack on officials. Senior officials who need a vehicle for security or operational reasons should retain one, but the default should be a pool.
 
 ---
 
+### 5.3 Supporting measures
 
-### 6.18 Supporting measures
+The headline measures are supported by school and workplace travel plans, carpool and ride-sharing, public awareness, and a public dashboard (A). These should not displace the seventeen measures.
 
 - **School and workplace travel plans.** Staggered start and finish times, shuttle services, walking and cycling promotion, and telecommuting where possible.
 - **Carpool and ride-sharing.** Matching platforms, priority parking, and employer incentives.
-- **Public awareness.** A “know the rules” campaign before enforcement, in Dhivehi and English, with clear maps, signage, and a two-week warning period for new rules.
-- **Public dashboard.** Publish the ten core KPIs monthly.
+- **Public awareness.** A “know the rules” campaign before enforcement, in Dhivehi and English, with clear maps, signage, and a warning period for new rules.
+- **Public dashboard.** Publish the ten core key performance indicators (KPIs) regularly.
 
 These are supporting measures. They should not displace the seventeen headline measures.
 
 ---
 
+## 6. Precedents and international experience
 
-### 6.19 A funded traffic warden corps
+International examples are useful for principles, not for copying (R). Three are especially relevant. The evidence is reported practice and should be checked against the original evaluations before any budget or legal commitment.
 
-**Problem.** Police traffic capacity is stretched. Parking, footpath, bus-stop, school-gate, and clearway violations are under-observed, so enforcement is selective and fines are a lottery.
+*Reported practice (R), not legal obligations.*
 
-**Action.** Recruit a civilian traffic warden corps to observe, record, and issue notices for prescribed offences, and to support police at hot spots. Wardens should not replace police for moving-traffic enforcement, arrests, or safety-critical incidents.
-
-Government is investing in police training, facilities, and recruitment, but those investments take time to affect traffic policing. The warden corps is a complementary civilian capacity. It should be trained and deployed before fines are increased or new restrictions are enforced.
-
-Full corps: 40 wardens, 4 supervisors, and 2 data and admin staff. The first recruitment tranche should be 20 wardens, 2 supervisors, and 1 data officer, scaled to 40 only after two quarters of collection and performance data. A 20-person tranche costs about MVR 5.7 million a year including overhead.
-
-| Item | Assumption | Annual cost (MVR million) |
-|---|---|---:|
-| Warden salaries | 40 x MVR 15,500 x 12 | 7.44 |
-| Supervisor salaries | 4 x MVR 22,100 x 12 | 1.06 |
-| Data and admin | 2 x MVR 12,000 x 12 | 0.29 |
-| Overhead at 30% | Uniforms, training, devices, insurance, vehicles, office | 2.64 |
-| **Recurring salaries and overhead** | | **11.43** |
-| One-off digital enforcement system | Handhelds, app, back office | 2.50 |
-| Annual system licence and maintenance | | 0.60 |
-| **Year 1 total** | | **14.53** |
-| **Recurring annual total** | | **12.03** |
-
-**Funding.** The corps needs a general-budget floor, with fines, permits and parking fees as top-up. Hypothecating warden salaries to fines is success-punishing: if deterrence works, notices fall and the revenue base collapses. The model below therefore does not assume 10,000 permits and does not count mechanised parking revenue before any facility exists.
-
-| Source | Assumption | Annual revenue (MVR million) |
-|---|---|---:|
-| Fines | 40 wardens x 4 notices/day x 250 days = 40,000; average MVR 250; 65% collection. This is not a ticket target. | 6.50 |
-| Resident permits | About 2,000 four-wheel permits, capped by marked resident bays, average MVR 800 | 1.60 |
-| Parking fees | Year 1 net, no mechanised parking surplus | 0.50 |
-| Taxi and other licensing | Conservative | 0.50 |
-| **Revenue-backed total** | | **9.10** |
-| **Recurring cost** | | **12.03** |
-| **General-budget floor required** | | **2.93** |
-| Mechanised parking surplus | From year 2+, only after a facility opens; not assumed in year 1 | up to 1.00 |
-
-If the marked-bay count yields fewer than 2,000 permits, the permit line falls and the general-budget floor rises. The Council should use the actual count, not the planning assumption.
-
-**Downside case.** The base case assumes 40,000 notices and 65 per cent collection. That may be optimistic, and it will fall if compliance improves. The table shows the sensitivity and the budget floor needed.
-
-| Scenario | Notices | Fine collection | Permits | Revenue-backed (MVR m) | Cost (MVR m) | General-budget floor (MVR m) |
-|---|---:|---:|---:|---:|---:|---:|
-| Base | 40,000 | 65% | 2,000 | 9.1 | 12.0 | 2.9 |
-| Downside | 34,000 | 50% | 1,500 | 6.9 | 12.0 | 5.1 |
-| Stress | 28,000 | 50% | 1,000 | 5.3 | 12.0 | 6.7 |
-
-If the first two quarters show a shortfall, the Council should pause at 20 wardens, use the Council budget for the balance, or reduce the digital system scope. It should not introduce ticket quotas. The Council should publish the collection rate and adjust the warden count, not set ticket quotas. Quotas create harassment and undermine legitimacy. The Ministry of Finance and MIRA must confirm whether fine hypothecation is legally possible; if it is not, the floor is carried in the Council budget and fine revenue goes to general revenue.
-
-**Legal and governance design.**
-
-- Designate wardens as “authorised officers” under the Land Transport Act or regulations.
-- Limit their powers to prescribed notices; police retain arrest, towing, and moving-traffic powers.
-- Require photographic evidence, time, location, and a unique notice number.
-- Introduce body cameras or recorded audio for interactions, with a privacy policy.
-- Create an independent appeal and complaints route.
-- Train in de-escalation, disability awareness, and customer service.
-- Prohibit performance pay based on the number of fines.
-
-**Reference.** The job descriptions and SOPs are in the companion warden operations manual, and the recruitment timeline, selection process, training plan and budget are in the separate hiring plan.
-
-**Lead.** Maldives Police Service and Male’ City Council, with MIRA for collection.
-
-**Timeline.** Recruit and train in 0–6 months; deploy the first 20 in the highest-pressure zones; scale to 40 only after two quarters of collection and performance data.
-
-**Cost band.** High: recurring annual cost is about MVR 12 million for the full corps.
-
-**KPI.** Notices issued and paid; repeat offences; appeal outcomes; complaints; clearance time; public satisfaction.
-
----
-
-
-### 6.20 Community service for road maintenance
-
-**Problem.** Routine road and footpath maintenance is underfunded, while minor traffic offences clog the courts and fines go unpaid.
-
-**Action.** Use community service as a sentencing and fine-substitution option for minor traffic offences, and direct the hours to routine road and footpath maintenance.
-
-Eligible work:
-
-- pothole patching and edge repairs under supervision;
-- footpath sweeping, weeding, and drain clearing;
-- sign, bollard, and guardrail cleaning;
-- painting and minor street furniture repair;
-- planting and watering;
-- beach and public-space cleaning.
-
-Not eligible:
-
-- work with heavy machinery or hazardous materials;
-- electrical work;
-- work that replaces a paid municipal employee;
-- work without supervision, insurance, and personal protective equipment.
-
-**Legal route.** Amend the Land Transport Act or its regulations to allow community service for minor parking and traffic offences, or use community service orders under the criminal procedure framework for more serious offences. Set the conversion rate by regulation, for example two hours per MVR 100, capped at 40 hours per person per year. Require the Council, MIRA, and the probation service to coordinate referrals and records.
-
-**Indicative value.** In a base case of 30,000 minor offences a year, with 40 per cent of eligible first offences choosing service and 2 hours per case, the programme produces about 24,000 hours, equivalent to about 12 full-time workers. At MVR 100 per hour, that is about MVR 2.4 million of additional maintenance work, against about MVR 0.8 million of supervision cost. This is **not a net budget saving**: additional work is not a cash saving, and the programme must not replace paid employees. It is a value-for-money estimate for additional output, and the 40 per cent take-up is a capacity assumption, not a target. The 40-hour annual cap is a safeguard; it will bind only for repeat or high-value cases.
-
-**Safeguards.** Do not use community service to disguise cuts to the maintenance workforce. Publish hours, type of work, and completion rates. Track injuries and near-misses. Allow exemptions for health, disability, caring responsibilities, and distance. Provide transport, water, shade, and rest breaks. The work must be additional to the Council’s statutory maintenance duty.
-
-**Lead.** Male’ City Council, MIRA, and the probation service.
-
-**Timeline.** Design and legal review in 3–6 months; pilot in two wards within 12 months.
-
-**Cost band.** Low.
-
-**KPI.** Community-service hours; completion rate; maintenance tasks completed; injuries; value of additional work; supervision cost.
-
----
-
-## 7. Phasing and implementation
-
-**Six-month delivery boundary.** Six months is enough for the administrative measures: the night protocol, the enforcement charter and schedule, abandoned and long-parked vehicle removal, the public survey and baseline, the first warden tranche recruited and trained, the vertical parking site survey and business case, the taxi fare schedule and consultation, cycle-taxi registration under existing powers, heavy-vehicle windows, resident-permit pilot design, and the road and state-fleet audits.
-
-It is not enough to amend the Act, launch the red-tag scheme, lower fines, introduce community service for minor parking, license taxi apps, run the dispute platform, reform taxi centres, roll out permits city-wide, or open vertical parking. Those are statutory or 12–24 month deliverables. The plan should be judged on the six-month administrative list, not on the full reform track.
-
-### 7.1 Phase 1: 0–3 months — administrative
-
-- Adopt and publish the night protocol.
-- Publish the enforcement charter and first schedule; prepare the red tag for introduction with the statutory amendments.
-- Start abandoned and long-parked vehicle removal, provided a storage yard is secured.
-- Enforce clearways, footpaths, bus stops, school gates, and the 10-foot corner rule under existing powers.
-- Launch the public survey, baseline data collection, and the Dhivehi awareness campaign.
-- Advertise, recruit and begin training the first traffic wardens; prepare the designation regulation.
-- Commission the vertical motorcycle parking site survey and business case.
-- Prepare the taxi fare schedule, app data standard, dispute-platform rules and centre service rules for consultation with drivers, app operators and centres; publish them in Phase 2.
-- Prepare cycle-taxi registration using existing taxi-centre registration, a numbered plate and a photo badge; open registration in Phase 2.
-- Prepare the heavy vehicle and loading windows; publish the schedule in Phase 2.
-- Complete the road audit and the state fleet audit.
-
-### 7.2 Phase 2: 3–6 months — administrative and regulatory preparation
-
-- Deploy the first 20 wardens in the highest-pressure zones.
-- Publish the taxi fare schedule, app data standard, dispute-platform rules and centre service rules, and begin consultation with drivers, app operators and centres.
-- Open cycle-taxi registration under existing powers.
-- Publish and implement the heavy vehicle and loading windows.
-- Complete the vertical parking site survey and business case; prepare the tender.
-- Design the community-service road-maintenance pilot and the resident-permit pilot; begin the permit pilot only if the regulation is in force.
-- Remove abandoned motorcycles and reallocate free dedicated parking.
-- Publish the first coverage map and the first monthly enforcement data.
-- Submit the draft bill and regulations to the Attorney General; secure a Ministry of Transport sponsor and a Majlis committee route.
-
-### 7.3 Statutory track: 6–18 months
-
-The statutory items are not Phase 1 deliverables. They are:
-
-- lower parking fines and the three-tier offence schedule;
-- community service for minor parking and road maintenance;
-- the red-tag scheme and its self-release procedure;
-- the compensation order, subject to counsel;
-- warden designation and prescribed notice powers;
-- taxi metering and the refusal offence;
-- the taxi app data standard, dispute platform, and centre obligations;
-- cycle-taxi licensing and the nationality rule;
-- resident parking permits;
-- garage-letter repeal;
-- vertical parking site designation, safety standards, and surface-bay retirement.
-
-**Legislative route.** The Ministry of Transport should sponsor the bill, the Attorney General should draft it, and the People’s Majlis should receive it by month 6. The target is passage by month 12–18. The task force should publish a clause-by-clause table showing which measure depends on which amendment, and should not report a statutory measure as “on track” until the bill has a sponsor, a committee route, and a published timetable. If passage slips, the administrative measures proceed and the statutory items stay on the 6–24 month track.
-
-### 7.4 Phase 3: 6–24 months — implementation
-
-- License taxi apps to the open standard, launch metering and the dispute platform, create the first ranks, and require centres to provide a defined service.
-- Scale the warden corps to 40 only if collection and performance support it.
-- Procure and open the first 300–600 vertical parking spaces; retire marked surface bays only after the transition buffer and only if free replacement capacity is available.
-- Extend resident permits city-wide after the pilot and regulation.
-- Start the road width and pedestrian-street rollout in school and hospital areas.
-- Complete the state fleet right-sizing, with the document’s proposed 20 per cent as the floor.
-- Review wardens, community service, the night protocol, fines, red tags, and taxi reforms.
-- Publish the first annual livability report.
-
-### 7.5 Governance
-
-A **Male’ City Council-led cross-agency task force** should coordinate the plan. Core members:
-
-- Male’ City Council (chair and secretariat);
-- Ministry of Transport;
-- Maldives Police Service;
-- Taxi Board;
-- Greater Male’ Transport and Mobility Office.
-
-Supporting agencies:
-
-- Maldives Inland Revenue Authority (fines, community service, instalments);
-- Ministry of Finance (state fleet reform);
-- Ministry of Health (hospital access);
-- Ministry of Education (school travel plans);
-- Probation service (community-service referrals and supervision);
-- Hulhumale’ and Villimale’ councils and HDC (regional measures, land and local enforcement);
-- Attorney General (drafting and legal review);
-- data protection authority or applicable regulator (privacy and data basis).
-
-The task force should meet weekly in Phase 1, then fortnightly. It should maintain a single action tracker and a public dashboard.
-
-**Capacity budget.** The plan diagnoses weak administrative capacity and then adds a demanding schedule. Before Phase 1, each agency should publish the FTE and cost it needs. As a planning assumption: Council 6 FTE, Police 4, GMTMO 3, MIRA 2, Ministry of Transport 3, Ministry of Finance 1, and Health and Education 1 each. If those posts cannot be filled, the plan should be reduced to the 20-warden, two-site version rather than spread thin across all seventeen measures. The per-term school loading timetable and monthly dashboard are deliberately lighter than a daily timetable.
-
-**Decision rights.**
-
-| Decision | Lead | Consulted | Informed |
+| City | What it did | What worked | What to adapt for Male’ |
 |---|---|---|---|
-| Night protocol; enforcement priorities | Council and Police | MIRA, Attorney General | Public |
-| Lower fines, red tags, community service, compensation order | People’s Majlis (statute); Ministry of Transport (bill) | Attorney General, Council, Police, MIRA | Public |
-| Abandoned vehicle removal | Council | Police | Public |
-| Resident parking permits | Council | Ministry of Transport, community groups | Public |
-| Taxi metering, app standards, and centre accountability | Ministry of Transport and GMTMO | Taxi Board, drivers, app operators | Public |
-| Cycle taxis | Council and Ministry of Transport | Police, immigration authorities | Public |
-| Warden corps | Police and Council | MIRA, Council HR, Attorney General | Public |
-| Vertical parking gates | GMTMO | Council, Ministry of Finance, Ministry of Transport | Public |
-| State fleet right-sizing | Ministry of Finance | Cabinet Office | Public |
-| Regional measures | Council with Hulhumale’ and Villimale’ councils and HDC | Ministry of Transport, GMTMO | Public |
+| Madrid | Phased pedestrianization and low-emission zones under Madrid 360 | Public satisfaction rose after implementation; many businesses that feared lost custom later expected sales to rise | Phase the rollout, communicate early, monitor traffic displacement, and retain access for people who cannot walk far |
+| Singapore | Long-term integrated planning and the Friendly Streets programme, with sustained funding for sheltered walkways and wider footpaths | Integrated planning and a long funding horizon | Build a permanent joint body and a multi-year budget line; design for heat and rain |
+| Paris | A large protected cycling programme, with reported investment of over EUR 250 million for 2021–2026 | Measured increases in cycling where protected networks were built | Treat active mobility as core infrastructure; protect the network from motor traffic |
 
-**Dispute resolution.** If agencies disagree, the task force chair records the issue and sets a 30-day decision deadline. If the issue remains unresolved, it goes to the Mayor and the Ministry of Transport, and then to the Cabinet Office. No agency should be able to delay a measure indefinitely without a written reason. Statutory items also require a Majlis timetable; the Cabinet Office cannot substitute for it.
+Three cautions follow from the evidence:
 
-**Political transition safeguard.** Publish the business case, contracts, and a multi-year budget line. Use cross-party oversight and an independent audit. Avoid naming political champions. This reduces the risk that the programme is stopped when leadership changes.
+1. **Expect initial opposition.** Business groups often fear lost custom before a scheme opens. Pilots, before-and-after sales data, and clear communication reduce that fear.
+2. **Watch displacement.** Traffic and parking can move to nearby streets. Monitor surrounding areas, not just the scheme boundary.
+3. **Do not promise property-value gains.** The evidence is mixed: some United States studies find a premium, while some Asian studies find a negative or no correlation. The case should rest on access, health, safety, and business footfall, not on asset appreciation. Specific studies should be added to the source list before publication.
 
-### 7.6 Legal route
+For Male’, the main lesson is to adapt, not imitate. A motorcycle-dominated, island, tourism-dependent city cannot copy a continental pedestrianization model. It needs a phased, monitored, locally costed approach.
 
-This document distinguishes **administrative measures**, **regulations**, and **Act amendments**. The distinction is not cosmetic: lower fines, the red tag, community service for minor parking, the compensation order, warden designation, taxi metering and the refusal offence, cycle-taxi licensing and the nationality rule, resident parking permits, garage-letter repeal, and vertical parking site designation cannot be delivered by administrative circular alone.
+---
 
-Administrative:
+## 7. Implementation and legal considerations
 
-- night protocol;
-- enforcement priorities and charter;
+Some ideas can be done under existing powers. Others need regulations or an Act amendment. That is the only grouping here. There is no order and no timetable.
+
+### 7.1 What can be done under existing powers
+
+- a night-time enforcement protocol;
+- enforcement priorities and a published charter;
 - abandoned vehicle removal under 2021/R-150;
 - public awareness and data collection;
 - ranks and taxi-centre conditions where the existing regulation allows;
-- cycle-taxi registration under existing taxi-centre registration.
+- cycle-taxi registration under the existing taxi-centre registration.
 
-Regulations or Act amendments:
+### 7.2 What needs regulations or an Act amendment
 
 - lower parking fines;
 - community service for minor parking and road maintenance;
-- red-tag scheme;
-- compensation order;
+- the red-tag scheme;
+- the compensation order;
 - warden designation and prescribed notice powers;
-- taxi metering and refusal offence;
-- taxi app data standard, dispute platform, and centre obligations;
+- taxi metering and the refusal offence;
+- the taxi app data standard, dispute platform and centre obligations;
 - cycle-taxi licensing and the nationality rule;
 - resident parking permits;
 - garage-letter repeal;
-- vertical parking site designation, safety standards, and surface-bay retirement.
+- vertical parking site designation, safety standards and surface-bay retirement.
 
-The legal annex sets out the drafting elements.
+### 7.3 Who needs to work together
 
----
+Any future programme would need the Male’ City Council, the Ministry of Transport, the Police, the Taxi Board, GMTMO, MIRA, the Ministry of Finance, the Ministry of Health, the Ministry of Education, the probation service, and — for regional measures — the Hulhumale’ and Villimale’ councils and HDC. No one is assigned a lead. No institution has agreed to act.
+
+Each institution would need to check its staff and budget. If capacity is low, a smaller package is better than a big plan that nobody can deliver. The paper does not assume that any particular post or budget line will be available.
+
+### 7.4 Decisions and political risk
+
+Ideas that need a new law need a sponsor, legal drafting and a route through the People’s Majlis. Ideas that can be done by the authorities need a decision by the relevant authority. None of that has happened. This paper does not pretend otherwise.
+
+If institutions disagree, write it down and escalate. Publish business cases, contracts and budget assumptions. Use cross-party oversight and an independent audit. Do not rely on named political champions. That makes it harder to stop the programme when leaders change.
+
+The legal annex gives drafting ideas, not legal advice.
 
 ## 8. Costs and financing
 
-### 8.1 Indicative cost bands
+These are rough planning bands. They are not budget figures. They show the size of each idea. Real costs must come from quotes and a proper business case (A).
 
-The following bands are order-of-magnitude planning estimates for each measure over the 24-month track, not a six-month budget. They are not budget figures. They should be validated with the Council, the Ministry of Transport, and the Police.
+### 8.1 Rough cost bands
 
-| # | Measure | Indicative cost band | Main cost drivers |
+| # | Measure | Rough cost | Main cost drivers |
 |---|---|---|---|
-| 1 | Night protocol | Low | Signage, training, communication |
-| 2 | Fines, community service, red tags, warden corps | High | Warden recurring cost (about MVR 12m a year at full strength), devices, digital system, adjudication |
+| 1 | Night protocol | Low | Signs, training, communication |
+| 2 | Fines, community service, red tags, wardens | High | Wardens (about MVR 12m a year at full strength), devices, digital system, appeals |
 | 3 | Abandoned vehicle removal | Low–Medium | Towing, storage yard, auction, reporting |
 | 4 | Auction of unclaimed vehicles | Low | Storage and auction |
 | 5 | Garage-letter abolition | Low | Legal review and system change |
 | 6 | Resident parking permits | Low | Permits, enforcement, digital system |
-| 7 | Published enforcement rules and schedule | Low | Signage, publication, digital reporting, translation |
+| 7 | Published enforcement rules and schedule | Low | Signs, publication, digital reporting, translation |
 | 8 | Taxi metering and fare cap | Medium | App integration, driver onboarding, data |
 | 9 | App standards and dispute platform | Medium | Platform, app integration, data systems |
 | 10 | Taxi centre accountability | Low–Medium | Registers, administration, ranks, enforcement |
-| 11 | Licensed-taxi compact | High | Fee relief, welfare cover, transition fund, ranks |
+| 11 | Licensed-taxi compact | High | Fee relief, welfare, transition fund, ranks |
 | 12 | Cycle taxis | Low | Registration, badges, safety checks, enforcement |
 | 13 | Vertical motorcycle parking pilot | High | Equipment, shipping, civil works, electrical, installation, O&M |
-| 14 | Heavy vehicle and loading windows | Low | Signage, enforcement, engagement |
-| 15 | Road width and emergency access standard | High | Capital works, footpaths, drainage, lighting |
-| 16 | Pedestrian streets | High | Capital works, footpaths, drainage, lighting, landscaping |
-| 17 | State fleet right-sizing | Low | Audit, booking system; should produce savings |
+| 14 | Heavy vehicle and loading windows | Low | Signs, enforcement, engagement |
+| 15 | Road width and emergency access standard | High | Road works, footpaths, drainage, lighting |
+| 16 | Pedestrian streets | High | Road works, footpaths, drainage, lighting, landscaping |
+| 17 | State fleet right-sizing | Low | Audit, booking system; should save money |
 
-**Bands:** Low = under MVR 1 million; Medium = MVR 1–5 million; High = above MVR 5 million over the 24-month delivery track. These thresholds are planning assumptions and should be replaced with actual estimates. The five-year road and pedestrian capital rollout is larger than these bands and should be budgeted separately.
+Low means under MVR 1 million. Medium means MVR 1–5 million. High means above MVR 5 million for a full roll-out. These are assumptions. Replace them with real estimates. Road and pedestrian works are bigger and need a separate budget.
 
-**Other costs to budget.** The table does not include every implementation cost. Add: a storage yard at MVR 0.2–0.5 million a year; ANPR and handheld devices inside the digital enforcement system; Dhivehi translation and design at MVR 0.05–0.1 million; and a data protection or privacy impact assessment at MVR 0.05–0.1 million. These are planning assumptions.
+**Other costs to remember.** A storage yard (MVR 0.2–0.5 million a year), ANPR and handheld devices, Dhivehi translation and design (MVR 0.05–0.1 million), and a privacy impact assessment (MVR 0.05–0.1 million).
 
-**Cost confidence.** These are order-of-magnitude bands, not bills of quantities. The vertical parking range is especially wide because site conditions, marine protection, and island logistics drive cost. The warden revenue model is sensitive to fine collection, permit take-up and compliance improvement. Treat all figures as planning assumptions until the site survey, procurement, and the first two quarters of collection data are available.
+**How sure are we?** Not very. The vertical parking range is wide because site conditions, salt, flood risk and island logistics drive cost. Warden revenue depends on collection, permits and compliance. Treat every number as a planning assumption until the survey, buying process and early collection data are in.
 
-### 8.2 Financing options
+### 8.2 Where the money could come from
 
-- Male’ City Council budget, including a general-budget floor for the warden corps.
-- Ministry of Transport and Police budgets.
-- Public Sector Investment Programme (PSIP).
-- MIRA fine revenue and instalment payments, as top-up; hypothecation must be confirmed with the Ministry of Finance and MIRA before it is relied on.
+- The Male’ City Council budget, including a minimum general-budget line for wardens.
+- The Ministry of Transport and Police budgets.
+- The Public Sector Investment Programme (PSIP).
+- MIRA fine revenue and instalment payments, as top-up. Check with the Ministry of Finance and MIRA before relying on this.
 - Taxi licensing and dispatch fees.
-- Resident parking permit revenue, projected from the actual marked-bay cap.
-- Mechanised parking fees and concessions, from year 2 onward only.
-- State fleet savings.
+- Resident parking permit revenue, based on the real number of marked bays.
+- Machine parking fees and contracts, only after a facility opens.
+- Savings from the state fleet.
 - Development partners and climate and mobility funds.
-- A City Investment Facility or similar pooled vehicle combining public, private, and development finance.
-- ADB and World Bank transport planning support, subject to project-level approval.
+- A pooled City Investment Facility with public, private and development money.
+- Asian Development Bank (ADB) and World Bank transport planning support, subject to approval.
 - Private sponsorship for public awareness and taxi ranks.
-- SDFC for low-cost taxi finance, the Maldives Pension Administration Office for pension enrolment, and a state-backed or group insurance scheme for health and injury cover.
+- SDFC for low-cost taxi finance, the Maldives Pension Administration Office for pensions, and a state-backed or group insurance scheme for health and injury cover.
 
-The Maldives is at high risk of debt distress according to the joint World Bank/IMF Debt Sustainability Assessment. That limits fiscal space for large capital projects. The programme should prioritise low-cost, revenue-backed measures and use concessional or private finance for capital. It should align requests with the Third NDC and the successor to the Strategic Action Plan to access climate and transport funding.
+The Maldives is at high risk of debt distress, according to the joint World Bank/IMF Debt Sustainability Assessment. That limits money for big building projects. So start with low-cost ideas that bring in revenue. Use contractal or private money for capital. Align requests with the Third NDC and the successor to the Strategic Action Plan.
 
-### 8.3 Financing sequence
+### 8.3 How to pay for it
 
-1. Use existing Council, Police, and ministry budgets for the low-cost measures in the first six months.
-2. Use a general-budget floor for the warden corps, with fine, permit and parking revenue as top-up. Do not budget on the assumption that fines will rise; success reduces them.
-3. Use the Public Sector Investment Programme or Council capital for the digital enforcement system and the vertical parking pilot.
-4. Use a design-build-operate-maintain concession or public-private partnership for vertical parking only after the pilot gates are met.
-5. Use development partners for the feasibility study, pilot evaluation, and climate-mobility components.
-6. Fund taxi-compact benefits only when the institution and budget line are named; otherwise phase them.
-7. If the financing does not materialise, scale down to 20 wardens and two parking sites. Do not commit to the ceiling.
+1. Use existing Council, Police and ministry budgets for low-cost ideas where possible.
+2. Use a general-budget line for the warden corps. Fines, permits and parking fees only top it up. Do not budget on the hope that fines will rise; if enforcement works, fines fall.
+3. Use PSIP or Council capital for the digital enforcement system and the vertical parking pilot.
+4. Use a design-build-operate-maintain contract or public-private partnership (PPP) for vertical parking only after the pilot gates are met.
+5. Use development partners for the feasibility study, pilot evaluation and climate-mobility parts.
+6. Fund taxi-compact benefits only when the institution and budget line are named. Otherwise phase them.
+7. If the money does not come, scale down to 20 wardens and two parking sites. Do not commit to the ceiling.
 
-The Council should publish a multi-year financing plan with a contingency line. A measure that cannot be funded should be deferred, not launched with an unfunded mandate.
+If a measure cannot be funded, it should wait. Do not launch an unfunded promise.
 
-### 8.4 Revenue-neutral options
+### 8.4 Ways to keep it cost-neutral
 
-- Use fine, permit, and parking revenue as top-up for wardens, digital enforcement and community-service supervision, not as the sole funding source.
-- Use any surplus, after the general-budget floor, for routine road maintenance and the community-service programme.
-- Use state fleet savings to fund road audits and pedestrian improvements.
-- Use taxi licensing fees to fund app integration and rank management, but do not cut the fee and spend the same revenue twice.
+- Use fine, permit and parking money as top-up for wardens, digital enforcement and community-service supervision. Do not rely on it alone.
+- Use any surplus after the general-budget line for routine road maintenance and community service.
+- Use state fleet savings for road audits and pedestrian improvements.
+- Use taxi licensing fees for app integration and rank management. Do not cut the fee and spend the same money twice.
 
-This document does not propose new congestion pricing. It relies on fines, permits, licensing, and fleet savings.
+This paper does not propose a new congestion charge. It relies on fines, permits, licensing and fleet savings.
 
----
+## 9. Risks and safeguards
 
-## 9. Monitoring and evaluation
+Here are the main risks and what could reduce them. These are our judgements (A), based on the evidence above and the ledger in Annex A.
 
-### 9.1 KPIs
+| Theme | What could go wrong | What could reduce the risk |
+|---|---|---|
+| 1. Legal and organisational | The law does not change. The red tag or compensation order is challenged. The data law is missing. Agencies are overloaded. Parliament is not involved. | Publish a clause-by-clause table. Find a sponsor and a Majlis route if the idea is pursued. Get legal advice on the red tag and compensation order. Confirm the data law before ANPR, body cameras or trip logging. Check staff capacity. Use the 20-warden, two-site fallback. |
+| 2. Money and delivery | Warden money falls as compliance improves. Permits bring in less than assumed. Compact benefits are unfunded. Debt limits capital. The storage yard or buying process is not ready. | Use a general-budget line, with fines as top-up. Base permits on the marked-bay count. Phase compact benefits and name SDFC, pension and insurance institutions. Use PSIP or contracts. Find the storage yard before towing. Use competitive tender. |
+| 3. Public trust and fairness | Wardens are seen as revenue collectors. Community service is seen as cheap labour. Permits exclude low-income or expatriate residents. The night rule is abused. Tourism or business pushes back. | No ticket quotas. Body cameras and independent appeals. Extra work only with consent, insurance and published hours. Individual-income discounts, expat eligibility and regular equity reports. Keep safety exceptions and review the night rule after a trial. Use freight windows and before-and-after sales data. |
+| 4. Street space and displacement | Parking and traffic move to nearby streets. Motorcycles are displaced by the narrow-road ban. The 1:1 rule removes free bays. Vertical parking becomes a white elephant. Road works disrupt traffic. Pedestrianization raises rents. | Use permits, clearways and enforcement. Phase the narrow-road ban with replacement free bays. Retire only legal marked bays and keep a transition buffer. Use feasibility gates and independent review. Phase works by area and communicate. Monitor rents and link redevelopment to affordable housing. |
+| 5. Evidence and operations | Data gaps. Accident figures are misread. Vertical capacity is overestimated. ANPR cannot read motorcycle plates. Salt, flood, fire or power failure. Uncertainty. | Publish the baseline as soon as possible and use the confidence ladder. Check the Hulhumale’ share with Police. Treat vertical figures as ceilings. Use handheld checks for motorcycles. Use marine-grade coatings, raised plinths, drainage, fire suppression and backup power. Report progress openly. |
 
-The plan has ten core KPIs. Project-level indicators sit underneath them and do not change the headline count.
+## 10. Monitoring and public data
 
-| # | KPI | Baseline source | Frequency |
-|---|---|---|---|
-| 1 | Road space freed | Council and Police records; survey | Monthly |
-| 2 | Taxi active rate and fare compliance | Odometer and app data | Monthly |
-| 3 | Crashes and injuries | Police data | Monthly |
-| 4 | Public satisfaction | Survey | Quarterly |
-| 5 | Enforcement actions and fine payment rate | Police and Council records; MIRA | Monthly |
-| 6 | Schedule adherence | Council and Police records | Monthly |
-| 7 | Public awareness of the rules, in Dhivehi and English | Survey | Quarterly |
-| 8 | Parking compliance | Wardens and survey | Monthly |
-| 9 | Mechanised motorcycle spaces, utilisation and free bays | GMTMO and operator data | Monthly |
-| 10 | Community-service hours and tasks | Council and probation records | Quarterly |
+These are ideas for measuring progress, not promises (A).
 
-Average traffic speed is not a livability target and is not in the core set; it rewards faster driving. Use pedestrian delay, injury rates and travel-time reliability instead, as project-level indicators. Surface motorcycle bays retired and net free-bay loss are reported under KPI 9 so that the 1:1 rule cannot hide a loss of free parking.
+### 10.1 What to measure
 
-### 9.2 Baseline data plan
+Here are ten core indicators. Project-level indicators sit underneath them. They do not change the headline count.
 
-There is no complete baseline yet. The task force should:
+| # | Indicator | Where the baseline comes from |
+|---|---|---|
+| 1 | Road space freed | Council and Police records; survey |
+| 2 | Taxi active rate and fare compliance | Odometer and app data |
+| 3 | Crashes and injuries | Police data |
+| 4 | Public satisfaction | Survey |
+| 5 | Enforcement actions and fine payment rate | Police and Council records; MIRA |
+| 6 | Schedule adherence | Council and Police records |
+| 7 | Public awareness of the rules, in Dhivehi and English | Survey |
+| 8 | Parking compliance | Wardens and survey |
+| 9 | Machine motorcycle spaces, use and free bays | GMTMO and operator data |
+| 10 | Community-service hours and tasks | Council and probation records |
 
-1. Use the IUM study for the starting point.
-2. Launch the core public survey and the motorcycle, car, taxi, and business modules immediately.
-3. Request data from the Police, the Ministry of Transport, the Taxi Board, the GMTMO, and the Council.
-4. Use the Male’ City Council Urban Mobility Survey and the HDC/UNDP Hulhumale’ Liveability Index as existing data sources, and align the new survey questions with them.
-5. Conduct a two-week observation study at priority locations.
-6. Publish the baseline within 60 days.
+Do not use average traffic speed as a target. It rewards faster driving. Use pedestrian delay, injuries and travel-time reliability instead. Report free motorcycle bays lost under indicator 9, so the 1:1 rule cannot hide a loss of free parking.
 
-**Data confidence ladder.**
+### 10.2 Baseline
 
-| Claim | Current source | Confidence | Next step |
-|---|---|---|---|
-| Vehicle numbers and types | IUM study | Medium | Reconcile with registration data |
-| Road space and parking slots | IUM study | Medium | Verify with a road and parking audit |
-| Vehicle ownership and use | IUM study and survey | Low–Medium | Core survey and registration data |
-| Vertical parking demand | Market products and assumptions | Low | Demand test and pilot |
-| Vertical parking cost | Supplier ranges | Low | Three itemised quotations |
-| Fine collection rate | Planning assumption | Low | MIRA collection data |
-| Willingness to pay | Not yet measured | Low | Survey payment cards |
-| Hulhumale’ accident share | 2026 media report | Low | Verify with Police data |
-| Public perceptions and liveability | Hulhumale’ Liveability Index | Medium | Align survey questions and KPIs |
+There is no complete baseline yet. A baseline plan would:
 
-Do not scale vertical parking or adjust fine levels until the baseline and the first pilot data are available.
+1. Start with the IUM study.
+2. Run the public survey and the motorcycle, car, taxi and business modules as an early step.
+3. Ask the Police, the Ministry of Transport, the Taxi Board, GMTMO and the Council for data.
+4. Use the Male’ City Council Urban Mobility Survey and the HDC/UNDP Hulhumale’ Liveability Index as existing sources. Align the new survey questions with them.
+5. Do a short observation study at priority locations.
+6. Publish the baseline when it is ready.
 
-### 9.3 Public dashboard
+Do not scale vertical parking or change fines until the baseline and the first pilot data are in.
 
-Publish the ten KPIs monthly on the Council and GMTMO websites, in Dhivehi and English. Include the number of vehicles removed, taxis active, fines issued and paid, appeals, crashes, mechanised spaces and utilisation, free motorcycle bays, community-service hours, and survey results. Use simple charts and a short narrative.
+### 10.3 Dashboard
 
-Publish an annual indicator report and a biennial independent review. Model the report on the Hulhumale’ Liveability Index and on Germany’s biennial sustainable development indicators. This gives the public and the Council a fixed point to judge progress and adjust course.
+Publish the ten indicators regularly on the Council and GMTMO websites, in Dhivehi and English. Include the number of vehicles removed, taxis active, fines issued and paid, appeals, crashes, machine spaces and use, free motorcycle bays, community-service hours and survey results. Use simple charts and a short narrative.
 
-### 9.4 Review points
+Publish periodic reports and independent reviews. Model them on the Hulhumale’ Liveability Index and on comparable sustainable-development indicators. That gives the public and the Council a fixed point to judge progress and change course.
 
-- 3-month review: night protocol, enforcement charter, abandoned vehicles, red-tag preparation.
-- 6-month review: warden tranche, permit pilot design and regulation, loading windows, community-service design, vertical parking business case, bill progress.
-- 12-month review: taxi metering, app platform, centre reform, warden scale-up, vertical parking procurement, road standard, statutory passage.
-- 24-month review: vertical parking pilot, pedestrian streets, state fleet right-sizing, city-wide permits.
+### 10.4 When to review
 
----
-
-## 10. Risks and mitigation
-
-| Theme | Key risks | Mitigation | Owner |
-|---|---|---|---|
-| 1. Legal and institutional | Statutory items slip; red tag, appeal or compensation order challenged; data protection basis missing; agencies overloaded; Parliament absent from the delivery chain | Publish a clause-by-clause bill table; secure a Ministry sponsor and Majlis committee route by month 6; take counsel on the red tag and compensation order; confirm the data law before ANPR, body cameras or trip logging; publish each agency’s FTE budget; use the 20-warden, two-site fallback | Ministry of Transport, Attorney General, Council, GMTMO |
-| 2. Fiscal and delivery | Warden revenue falls as compliance improves; permit cap yields less revenue than assumed; compact benefits are unfunded; debt distress limits capital; storage yard or procurement not secured | General-budget floor with fines as top-up; project permits from the marked-bay cap; phase compact benefits and name SDFC, pension and insurance institutions; use PSIP/concessions; identify the storage yard before towing; use competitive tender | Ministry of Finance, Council, MIRA |
-| 3. Public legitimacy and equity | Wardens seen as revenue collectors; community service seen as cheap labour; permits exclude low-income or expatriate residents; night tolerance abused; tourism or business backlash | No ticket quotas; body cameras and independent appeals; additional work only with consent, insurance and published hours; individual-income discounts, expat eligibility, annual equity report; keep safety exceptions and review the night protocol at three months; freight windows and before-and-after sales data | Council, Police, MIRA, probation service |
-| 4. Street space and displacement | Parking and traffic displaced to nearby streets; motorcycles displaced by the narrow-road ban; 1:1 rule removes free bays; vertical parking becomes a white elephant; road works disrupt traffic; pedestrianization raises rents | Resident permits, clearways and enforcement; phase the narrow-road ban with replacement free bays; retire only legal marked bays and keep a transition buffer; feasibility gates and independent review; phase works by area and communicate; monitor rents and link redevelopment to affordable housing | Council, GMTMO, Ministry of Transport |
-| 5. Evidence and operations | Data gaps; accident figures misread; vertical capacity overestimated; ANPR cannot read motorcycle plates; salt, flood, fire or power failure; timeline slips | Publish the baseline within 60 days and use the confidence ladder; verify the Hulhumale’ share with Police; treat vertical figures as ceilings; use handheld checks for motorcycles; marine-grade coatings, raised plinths, drainage, fire suppression and backup power; report slippage monthly | Council, GMTMO, Police |
-
----
+- After the baseline is published: review the night protocol, the enforcement charter, abandoned-vehicle figures and red-tag preparation.
+- When warden and permit data are available: review the warden tranche, permit design and regulation, loading windows, community-service design and the vertical parking business case.
+- When the taxi and vertical-parking work reaches a decision point: review metering, the app platform, centre reform, warden scale-up, buying process, the road standard and any progress on the law.
+- When the pilot data are in: review the vertical parking pilot, pedestrian streets, state fleet right-sizing and any city-wide permits.
 
 ## 11. What residents can do
 
@@ -1326,90 +1152,102 @@ Publish an annual indicator report and a biennial independent review. Model the 
 - Use taxis and public transport where possible.
 - Support the school and workplace travel plans.
 - Attend public consultations on pedestrian streets and parking zones.
-- Hold the task force to the published dashboard.
+- Hold any future programme to the published dashboard.
 
 ---
 
-## 12. Conclusion and call to action
+## 12. Conclusion
 
-Greater Male’ can make visible progress within six months. It cannot complete the whole reform in six months. It does not need a new city. It needs clearer rules, fairer enforcement, a working taxi system, and a government that leads by example.
+Greater Male’ does not need a new city. It needs clearer rules, fairer enforcement, a working taxi system, and a government that leads by example. The proposals in this paper are offered for discussion; none is costed to budget precision or assigned to an institution.
 
-The first six months should deliver the administrative wins:
+If the proposals are taken forward, the earlier possibilities would include:
 
 - a predictable night protocol;
 - a published enforcement charter and schedule;
 - abandoned vehicles removed and auctioned;
 - a public survey, a baseline, and a Dhivehi awareness campaign;
-- the first 20 traffic wardens recruited and deployed;
+- civilian traffic wardens;
 - heavy vehicles and loading moved out of the peak;
 - a vertical parking site survey and business case;
 - a road audit and a state fleet audit;
-- the taxi fare schedule and app standard out for consultation;
-- a resident-permit pilot design, not a city-wide scheme.
+- a taxi fare schedule and app standard for consultation;
+- a resident-permit design, not a city-wide scheme.
 
-The statutory track should deliver, by month 12–18 if the Majlis timetable holds:
+Some ideas need a new law or regulation. These are the main ones:
 
 - lower, fairer fines, community service for minor parking, and the red-tag scheme;
 - resident permits and garage-letter repeal;
 - taxi metering, the refusal offence, the dispute platform, and centre obligations;
 - cycle-taxi licensing and the nationality rule.
 
-The 6–24 month implementation track should deliver:
+Some ideas are for later. They need more study and separate money:
 
 - taxi app licensing, ranks, and centre reform;
 - a road standard that puts pedestrians and cyclists first;
 - pedestrian streets in school and hospital areas;
 - a scaled warden corps and city-wide permits;
-- the first 300–600 vertical parking spaces, subject to the pilot gates;
-- a pooled state fleet cut to the minimum necessary, with the document’s proposed 20 per cent as the floor.
+- vertical parking spaces, subject to the pilot gates;
+- a pooled state fleet cut to the minimum necessary, with the proposed 20 per cent as the floor.
 
-The ask is specific:
+The public can complete the survey, report violations, and ask for the data behind any future decision.
 
-- **Male’ City Council** should adopt the 6-month plan and lead the task force.
-- **The Ministry of Transport, the Police, the Taxi Board, and the GMTMO** should deliver their measures and publish data.
-- **The Ministry of Transport and the Attorney General** should put a sponsored bill to the People’s Majlis by month 6.
-- **The Ministry of Finance and the Cabinet Office** should approve the state fleet right-sizing.
-- **The public** should complete the survey, report violations, and hold the task force to account.
-
-The first test is not a new road. It is a clear footpath, a fair notice, and a parking space that is actually used.
+The test is not a new road. It is a clear footpath, a fair notice, and a parking space that is actually used.
 
 ---
 
 ## 13. Future considerations
 
-The following idea is not part of the 6-month action plan. It is recorded for future study and for the 24-month review.
+These are ideas for later study, not current proposals (A/R). They are not a substitute for the seventeen measures above.
 
 ### 13.1 Floating parking at North Harbour
 
-A public proposal by @DhivehiOne (23 November 2026) suggests acquiring one or two second-hand Pure Car & Truck Carriers (PCTCs), mooring them permanently at North Harbour once it becomes available after the Thilafushi move, and using them as floating parking for long-stay cars. The proposal estimates 3,000–4,000 spaces, a modest daily fee, and the release of 16–21 km of street space. It cites about 30,000 excess vehicles, which is broadly consistent with the IUM study’s proposed fleet of about 89,000 against about 119,000 vehicles on the road.
+Someone has suggested using one or two second-hand car carriers as floating car parks at North Harbour. The ships would be moored permanently after the Thilafushi move. The idea is to park long-stay cars there. The proposal estimates 3,000–4,000 spaces, a modest daily fee, and 16–21 km of street space freed. It cites about 30,000 excess vehicles. That is roughly in line with the IUM study’s 89,000 proposed fleet against about 119,000 vehicles on the road.
 
-**Assessment.** The idea is worth studying, but it is not a quick win. It could complement the parking, abandoned-vehicle, and resident-permit measures by giving long-stay vehicles an off-street alternative. It should not substitute for enforcement, permits, or the road standard.
+**Our view.** It is worth studying, but it is not a quick win. It could give long-stay cars an off-street option. It should not replace enforcement, permits or the road standard.
 
-**What a feasibility study should cover:**
+**What a study should look at:**
 
-- vessel acquisition or lease, and structural conversion;
+- buying or leasing the ships, and converting them;
 - mooring, access, and shuttle or ferry links to Male’;
-- fire safety, ventilation, and emergency evacuation;
-- marine environmental protection, fuel and waste management, and storm resilience;
-- insurance, liability, and security;
+- fire safety, ventilation and evacuation;
+- protection of the sea, fuel and waste management, and storm resilience;
+- insurance, liability and security;
 - customs and port approvals;
-- capital and operating costs, tariff, and utilisation;
-- management model, including a possible public-private partnership;
-- comparison with land-based parking, resident permits, and public transport improvements.
+- capital and running costs, fares and use;
+- who would run it, including a possible public-private partnership;
+- how it compares with land parking, permits and better public transport.
 
-**Potential leads.** Ministry of Transport, GMTMO, Maldives Ports Limited or MTCC, Male’ City Council, the Environment Protection Agency, and private operators.
+**Who would need to be involved if the idea were studied.** The Ministry of Transport, GMTMO, Maldives Ports Limited or MTCC, Male’ City Council, the Environment Protection Agency and private operators. No lead is assigned.
 
-**Next step.** Include the idea in the 24-month review as a candidate for a feasibility study. Do not commit public funds until the study is complete.
+**Next step.** Study it first. Do not spend public money until that study is done.
 
 **Source.** @DhivehiOne, X post, 23 November 2026: https://x.com/DhivehiOne/status/2124720920552251842
 
 ### 13.2 Bus rapid transit and ferry integration
 
-The international review suggests that a long-term network of bus priority, ferry integration, and possibly bus rapid transit should be studied after the first 24 months. It should be conditional on demand, financing, the road standard, and the performance of the first taxi and warden reforms. It is not part of the 6-month plan. A separate feasibility study should test corridor demand, terminal space, ferry connections, and operating costs before any commitment.
+A long-term network of bus priority, ferry integration and possibly bus rapid transit should be studied further. It should depend on demand, money, the road standard and how the taxi and warden reforms perform. It is not part of the current proposals. A separate study should test corridor demand, terminal space, ferry links and running costs before any commitment.
 
----
+## Annex A — Verification ledger and source notes
 
-## Annex A: Source notes and methods
+**Verification ledger.** The source did not contain a formal claim-by-claim ledger. This table reconstructs one from the source’s data-confidence ladder and source notes. Tags follow the evidence key. (U) material is not used as a fact in the brief.
+
+| Claim | Tag | Current source | Confidence | Next step |
+|---|---|---|---|---|
+| Vehicle numbers and types | R | IUM study | Medium | Reconcile with registration data |
+| Road space and parking slots | R | IUM study | Medium | Verify with a road and parking audit |
+| Vehicle ownership and use | R/A | IUM study and survey | Low–Medium | Core survey and registration data |
+| Vertical parking demand | A | Market products and assumptions | Low | Demand test and pilot |
+| Vertical parking cost | R/A | Supplier ranges | Low | Three itemised quotations |
+| Fine collection rate | A | Planning assumption | Low | MIRA collection data |
+| Willingness to pay | U | Not yet measured | Low | Survey payment cards |
+| Hulhumale’ accident share | R/U | 2026 media report | Low | Verify with Police data |
+| Public perceptions and liveability | R | Hulhumale’ Liveability Index | Medium | Align survey questions and KPIs |
+| 16,242 accidents | R/U | IUM study | Low | No period or geography; use as an order of magnitude |
+| 71,868 unroadworthy vehicles and 100,175 ceiling | R | IUM study | Medium | Different methods; do not use either as a target |
+| 132,230 motorcycle slots | R/U | IUM study | Low | Legal/observed mix undefined; audit before use |
+| Garage-letter rent | A/U | No complaint or case data | Low | Treat as a design flaw, not an accusation |
+| Earlier loading rules | A/R | Stakeholder accounts | Low | Source and evaluation not cited in the study |
+| Earlier vertical-parking episode | A/R | Stakeholder accounts | Low | Confirm the documentary record |
 
 The IUM report is cited, not reproduced, in this document. Permission to redistribute the report should be confirmed with IUM and the Council before it is published outside this project.
 
@@ -1419,19 +1257,19 @@ The IUM report is cited, not reproduced, in this document. Permission to redistr
 - The study does not define whether the 132,230 motorcycle slots are legal marked bays or include observed and informal positions. If they include informal positions, the 1.3 slots per motorcycle is not a measure of usable legal supply. This is why the document defines “surface bay” and treats reallocation separately from expansion.
 - The 71,868 unroadworthy vehicles and the 100,175 roadworthiness ceiling use different methods. The first is the current compliance gap; the second is the study’s method-based cap.
 - The proposed fleet of 89,413 is the sum of the four reduced categories (84,688) plus about 4,725 industrial and other vehicles that the study did not propose to reduce.
-- The 16,242 accident figure has no stated period or geography in the study. It is used as an order-of-magnitude figure, not an annual rate.
+- The 16,242 accident figure has no stated period or geography in the study. It is used as an rough figure, not an annual rate.
 - Supplier prices from Alibaba, IndiaMART and similar listings are indicative product listings, not quotations. They are used only to bound the cost range.
-- The 10-foot corner rule, the earlier loading rules, the destruction-of-unclaimed-vehicles practice, and the earlier vertical-parking episode are drawn from current practice, the study or stakeholder accounts. Their precise legal instruments and documentary references should be confirmed before publication.
+- The 10-foot corner rule, the earlier loading rules, the destruction-of-unclaimed-vehicles practice, and the earlier vertical-parking episode are drawn from current practice, the study or accounts from people involved. Their precise legal instruments and documentary references should be confirmed before publication.
 
 ---
 
-## Annex B: Public survey
+## Annex B — Survey instrument
 
 The survey is a 10-question, 3–5 minute, anonymous survey. It covers travel patterns, traffic problems, enforcement, and support for the proposed measures, including resident permits and pedestrian streets. It should be fielded in Dhivehi first, with an English version for non-Dhivehi speakers; the English-only survey in the earlier draft would fail the awareness KPI. The question set and the online form are available separately.
 
 ---
 
-## Annex C: Draft legal clauses
+## Annex C — Drafting instructions, not legal advice
 
 This annex provides drafting instructions, not legal advice. It should be reviewed by counsel.
 
@@ -1445,8 +1283,8 @@ Suggested provisions:
 4. **Summons.** The owner is summoned within a defined period.
 5. **Towing.** If the vehicle is not moved within two hours, it may be towed by an authorised tow operator acting under police authority, with the tow recorded. If it is blocking a road or emergency access, it may be towed immediately.
 6. **Appeal.** The owner may appeal to an independent adjudicator. There is no appeal fee, and an unsuccessful appeal does not increase the fine.
-7. **Outcome.** If the appeal succeeds and the evidence shows that another person moved or used the vehicle without consent, the case should be referred for prosecution or to the Act’s complaints and refund mechanism. A compensation order requires a clear statutory basis and should be drafted with counsel; the adjudicator should not convict or order compensation outside criminal procedure.
-8. **Data protection.** Personal data must be limited to what is necessary. The applicable data protection law must be confirmed; if no comprehensive framework applies, the scheme needs its own legal basis and a privacy impact assessment.
+7. **Outcome.** If the appeal succeeds and the evidence shows that another person moved or used the vehicle without consent, the case should be referred for prosecution or to the Act’s complaints and refund process. A compensation order requires a clear statutory basis and should be drafted with counsel; the adjudicator should not convict or order compensation outside criminal procedure.
+8. **Data protection.** Personal data must be limited to what is necessary. The applicable data protection law must be confirmed; if no comprehensive system applies, the scheme needs its own legal basis and a privacy impact assessment.
 
 ### C.2 Taxi metering, app standards, and centre obligations
 
@@ -1503,7 +1341,7 @@ Suggested provisions:
 2. **Powers.** Wardens may observe, record, and issue notices for parking, footpath, bus-stop, school-gate, and clearway offences. They may not arrest, tow, or direct moving traffic.
 3. **Evidence.** A notice must include a photograph, time, location, and unique notice number.
 4. **Appeal.** An independent appeal and complaints route must be available.
-5. **Data.** Personal data must be limited to what is necessary. The applicable data protection law must be confirmed; if no comprehensive framework applies, the scheme needs its own legal basis and a privacy impact assessment.
+5. **Data.** Personal data must be limited to what is necessary. The applicable data protection law must be confirmed; if no comprehensive system applies, the scheme needs its own legal basis and a privacy impact assessment.
 6. **Funding.** A general-budget floor should fund the warden corps, with fine, permit and parking revenue as top-up. Performance pay based on the number of notices is prohibited.
 
 ### C.6 Vertical motorcycle parking
@@ -1514,7 +1352,7 @@ Suggested provisions:
 2. **Safety.** Structures must meet fire, structural, electrical, flood, and accessibility standards set by regulation.
 3. **Operation.** Operators must publish utilisation, downtime, fees, and maintenance data.
 4. **Procurement.** Concessions must be awarded by competitive tender with published evaluation criteria.
-5. **Fees and no net loss.** The pilot should be free at the point of use for its first 12 months. Any later fee must cover operations and maintenance and a reasonable capital contribution, while preserving a free or discounted resident option and no net loss of free motorcycle parking. Retire a free designated bay only when an equivalent free or discounted space is available.
+5. **Fees and no net loss.** The pilot should be free at the point of use during the pilot. Any later fee must cover operations and maintenance and a reasonable capital contribution, while preserving a free or discounted resident option and no net loss of free motorcycle parking. Retire a free designated bay only when an equivalent free or discounted space is available.
 
 ### C.7 Cycle taxis
 
@@ -1530,7 +1368,7 @@ Suggested provisions:
 
 ---
 
-## Annex D: Sources
+## Annex D — Sources
 
 1. Islamic University of Maldives, *Assessment to Determine Vehicle Restrictions in the Greater Male’ Region (GMR): Final Report*, March 2025. Cited, not reproduced; permission to redistribute should be confirmed.
 2. Land Transport Act (Act No. 16/2026), in force 1 October 2026. Ministry of Economic Development, Transport and Trade: https://trade.gov.mv/en/laws-and-regulations/
@@ -1576,3 +1414,18 @@ Suggested provisions:
 ---
 
 **Status:** Working draft for discussion. The author welcomes comments, corrections and additional proposals through the public survey or the project team.
+
+---
+
+## Version history and corrections
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | 4 December 2026 | First working draft. |
+| 1.5 | 4 December 2026 | Added the IUM evidence base, the seventeen measures, cost bands, and annexes. |
+| 1.6 | 5 December 2026 | Removed implementation timelines, phases, and assigned leads. Reframed the paper as tentative proposals. |
+| 1.7 | 5 December 2026 | Restructured to the Expat Policy Brief format: title block, evidence key, negative-scope section, glossary, executive summary with headline points, a five-part policy package, tagged legal frame, and reworked annexes. |
+| 1.8 | 5 December 2026 | Plain-language rewrite. Shorter sentences, fewer technical terms, simpler explanations, and a more conversational executive summary and problem section. No change to the facts, proposals or numbers. |
+| 1.9 | 5 December 2026 | Added an Introduction before the executive summary, moved the reader’s guide after the summary, and expanded the executive summary and measure introductions for a lay and political audience. No change to the facts, proposals or numbers. |
+
+Corrections and additional proposals are welcome through the public survey or the project team. Substantive corrections increment the version number; there are no silent edits.

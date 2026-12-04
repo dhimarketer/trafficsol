@@ -17,30 +17,36 @@ CSS = """
   margin: 18mm 16mm 18mm 16mm;
 }
 body {
-  font-family: "DejaVu Sans", "Liberation Sans", sans-serif;
-  font-size: 10.2pt;
-  line-height: 1.45;
+  font-family: "Liberation Serif", "Times New Roman", serif;
+  font-size: 10.8pt;
+  line-height: 1.42;
   color: #1a202c;
 }
 h1 {
+  font-family: "Liberation Sans", "Helvetica", sans-serif;
   font-size: 21pt;
-  line-height: 1.2;
-  margin: 0 0 8mm 0;
-  color: #102a43;
+  line-height: 1.18;
+  margin: 0 0 6mm 0;
+  color: #16324f;
 }
 h2 {
-  font-size: 15pt;
+  font-family: "Liberation Serif", "Times New Roman", serif;
+  font-size: 15.5pt;
   margin: 9mm 0 3mm 0;
-  padding-bottom: 1.5mm;
-  border-bottom: 1.5px solid #bcccdc;
-  color: #102a43;
+  color: #16324f;
   page-break-after: avoid;
 }
 h3 {
-  font-size: 12.2pt;
+  font-family: "Liberation Serif", "Times New Roman", serif;
+  font-size: 12.6pt;
   margin: 6mm 0 2mm 0;
-  color: #243b53;
+  color: #24425f;
   page-break-after: avoid;
+}
+hr.title-rule {
+  border: 0;
+  border-top: 3px solid #c05621;
+  margin: 5mm 0 7mm 0;
 }
 h4 {
   font-size: 11pt;
@@ -123,6 +129,7 @@ def main() -> None:
     md = MarkdownIt("commonmark", {"html": True, "linkify": True}).enable("table").enable("strikethrough")
     body = md.render(text)
     body = body.replace('src="figures/', f'src="{(ROOT / "figures").as_uri()}/')
+    body = body.replace("<hr />", '<hr class="title-rule" />', 1)
     html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -144,11 +151,11 @@ def main() -> None:
                 "--quiet",
                 "--enable-local-file-access",
                 "--title",
-                "Moving Greater Male' — Working Paper v1.5",
+                "Moving Greater Male' — Public Brief v1.6",
                 "--footer-center",
                 "[page] / [topage]",
                 "--footer-right",
-                "Working paper v1.5",
+                "Working paper v1.6",
                 "--footer-font-size",
                 "8",
                 "--page-size",
