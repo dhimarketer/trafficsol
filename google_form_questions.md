@@ -2,6 +2,8 @@
 
 This is a ready-to-paste question set for Google Forms. It is designed for 3–5 minutes, 10 questions, English only, and anonymous responses.
 
+To create the form automatically, use `google_form_builder.gs` and follow `google_form_instructions.md`. Use this file if you prefer to build the form manually or need the exact wording.
+
 ---
 
 ## Form settings
@@ -131,8 +133,11 @@ This survey supports an independent policy brief on traffic and livability in th
 - Abandoned vehicle removal
 - Resident parking permits
 - Pedestrian-only streets
-- Taxi Service Charter and metered taxis
-- Motorcycle management
+- App-based taxi metering and dispute resolution
+- Motorcycle volume and parking
+- Vertical motorcycle parking pilot
+- Traffic warden corps
+- Community service for road maintenance
 - Heavy vehicle time windows
 - Peak-hour loading rules
 - State fleet consolidation
@@ -153,7 +158,10 @@ This survey supports an independent policy brief on traffic and livability in th
 - Red tags for obvious parking violations
 - Paid resident parking permits
 - Pedestrian-only streets
-- Metered taxis with a maximum fare
+- App-based taxi metering with a maximum fare
+- Vertical motorcycle parking at selected sites
+- A civilian traffic warden corps funded from fines
+- Community service for road maintenance
 - Restricting heavy vehicles at peak times
 - Pooling government vehicles
 - Carpool and ride-sharing incentives
